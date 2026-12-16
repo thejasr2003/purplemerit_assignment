@@ -1,0 +1,23 @@
+# secrets
+.env
+.env*
+!.env.example
+# deps / build
+node_modules/
+.next/
+out/
+build/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+# misc
+.DS_Store
+*.log
+.qodo/
+# large raw design exports (frame refs in design/reference are kept)
+design/01 — Creator Registration & Login.png
+design/Bookings@2x.png
+design/nodes/
+design/diff/
+test-results/
+playwright-report/

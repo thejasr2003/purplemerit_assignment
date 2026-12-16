@@ -1,0 +1,452 @@
+[
+  {
+    "id": "1:1527",
+    "name": "3a — Sign In or Sign Up (Creator) — ACC-001",
+    "section": "login",
+    "x": -7399,
+    "y": -3242,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3a-sign-in-or-sign-up-creator-acc-001--1-1527"
+  },
+  {
+    "id": "1:1550",
+    "name": "3b — Continue with Email (Existing Account) — ACC-001",
+    "section": "login",
+    "x": -4006,
+    "y": -3242,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3b-continue-with-email-existing-account-acc-001--1-1550"
+  },
+  {
+    "id": "1:1567",
+    "name": "3c — Continue with Email (New Account) — ACC-001",
+    "section": "login",
+    "x": -5783,
+    "y": -1838,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3c-continue-with-email-new-account-acc-001--1-1567"
+  },
+  {
+    "id": "1:1583",
+    "name": "3f — Profile Completion (Creator) — PRO-001",
+    "section": "login",
+    "x": -670.5,
+    "y": -3240,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-pro-001--1-1583"
+  },
+  {
+    "id": "1:1604",
+    "name": "Landing Page — Lo-Fi (Dummy)",
+    "section": "login",
+    "x": -9200,
+    "y": -3242,
+    "width": 1440,
+    "height": 1396,
+    "slug": "login--landing-page-lo-fi-dummy--1-1604"
+  },
+  {
+    "id": "1:1628",
+    "name": "3e — OTP Verification — ACC-004",
+    "section": "login",
+    "x": -3972,
+    "y": -388,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3e-otp-verification-acc-004--1-1628"
+  },
+  {
+    "id": "1:1647",
+    "name": "3a — Sign In or Sign Up via Phone (Creator) — ACC-001a",
+    "section": "login",
+    "x": -7594,
+    "y": -388,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3a-sign-in-or-sign-up-via-phone-creator-acc-001a--1-1647"
+  },
+  {
+    "id": "1:1680",
+    "name": "3f — Profile Completion (Creator) — Upload Error (Invalid File)",
+    "section": "login",
+    "x": -7685,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-upload-error-invalid-file--1-1680"
+  },
+  {
+    "id": "1:1704",
+    "name": "3f — Profile Completion (Creator) — Upload Error (Invalid File)",
+    "section": "login",
+    "x": -9200,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-upload-error-invalid-file--1-1704"
+  },
+  {
+    "id": "1:1728",
+    "name": "3f — Profile Completion (Creator) — Crop Photo (Upload Failed)",
+    "section": "login",
+    "x": -6053,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-crop-photo-upload-failed--1-1728"
+  },
+  {
+    "id": "1:1770",
+    "name": "3a — Sign In or Sign Up (Creator) — Filled (Active)",
+    "section": "login",
+    "x": -5840,
+    "y": -3242,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3a-sign-in-or-sign-up-creator-filled-active--1-1770"
+  },
+  {
+    "id": "1:1793",
+    "name": "3a — Sign In or Sign Up via Phone (Creator) — Filled (Active)",
+    "section": "login",
+    "x": -5783,
+    "y": -388,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3a-sign-in-or-sign-up-via-phone-creator-filled-active--1-1793"
+  },
+  {
+    "id": "1:1809",
+    "name": "3b — Continue with Email (Existing Account) — Filled (Active)",
+    "section": "login",
+    "x": -2487,
+    "y": -3242,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3b-continue-with-email-existing-account-filled-active--1-1809"
+  },
+  {
+    "id": "1:1826",
+    "name": "3c — Continue with Email (New Account) — Filled (Active)",
+    "section": "login",
+    "x": -4215,
+    "y": -1838,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3c-continue-with-email-new-account-filled-active--1-1826"
+  },
+  {
+    "id": "1:1842",
+    "name": "3f — Profile Completion (Creator) — Filled (Active)",
+    "section": "login",
+    "x": 946,
+    "y": -3240,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-filled-active--1-1842"
+  },
+  {
+    "id": "1:1863",
+    "name": "3e — OTP Verification — Filled (Active)",
+    "section": "login",
+    "x": -2438,
+    "y": -388,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3e-otp-verification-filled-active--1-1863"
+  },
+  {
+    "id": "1:1888",
+    "name": "3f — Profile Completion (Creator) — PRO-002",
+    "section": "login",
+    "x": 4304,
+    "y": -3244,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-pro-002--1-1888"
+  },
+  {
+    "id": "1:1909",
+    "name": "3g — Your Website (Preview + Customize) — New",
+    "section": "login",
+    "x": 6140,
+    "y": -3242,
+    "width": 1440,
+    "height": 1168,
+    "slug": "login--3g-your-website-preview-customize-new--1-1909"
+  },
+  {
+    "id": "1:2506",
+    "name": "3f — Profile Completion (Creator) — Crop Photo (After Upload)",
+    "section": "login",
+    "x": 2740,
+    "y": -3242,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-crop-photo-after-upload--1-2506"
+  },
+  {
+    "id": "1:2561",
+    "name": "3b-recovery-1 — Reset Password (Request) — ACC-006",
+    "section": "login",
+    "x": 818,
+    "y": -1830,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3b-recovery-1-reset-password-request-acc-006--1-2561"
+  },
+  {
+    "id": "1:2573",
+    "name": "3b-recovery-2 — Check Your Inbox — ACC-006",
+    "section": "login",
+    "x": -670,
+    "y": -1830,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3b-recovery-2-check-your-inbox-acc-006--1-2573"
+  },
+  {
+    "id": "1:2586",
+    "name": "3c — Continue with Email (New Account) — Error (Weak Password)",
+    "section": "login",
+    "x": -4343,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3c-continue-with-email-new-account-error-weak-password--1-2586"
+  },
+  {
+    "id": "1:2606",
+    "name": "3b — Continue with Email (Existing Account) — Error (Incorrect Password)",
+    "section": "login",
+    "x": -2578,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3b-continue-with-email-existing-account-error-incorrect-password--1-2606"
+  },
+  {
+    "id": "1:2626",
+    "name": "3e — OTP Verification — Error (Incorrect Code)",
+    "section": "login",
+    "x": -984,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3e-otp-verification-error-incorrect-code--1-2626"
+  },
+  {
+    "id": "1:2654",
+    "name": "3f — Profile Completion (Creator) — Error (Username Taken)",
+    "section": "login",
+    "x": 610,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3f-profile-completion-creator-error-username-taken--1-2654"
+  },
+  {
+    "id": "1:2686",
+    "name": "3a — Sign In or Sign Up (Creator) — Error (Invalid Email)",
+    "section": "login",
+    "x": 2204,
+    "y": 2496,
+    "width": 1440,
+    "height": 960,
+    "slug": "login--3a-sign-in-or-sign-up-creator-error-invalid-email--1-2686"
+  },
+  {
+    "id": "3:3860",
+    "name": "C1 — Calls: Landing (Fans)",
+    "section": "bookings",
+    "x": 9885,
+    "y": 7396,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c1-calls-landing-fans--3-3860"
+  },
+  {
+    "id": "3:4092",
+    "name": "C23 — Calls: View details · Fan request (Side panel)",
+    "section": "bookings",
+    "x": 12146,
+    "y": 7434,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c23-calls-view-details-fan-request-side-panel--3-4092"
+  },
+  {
+    "id": "3:4414",
+    "name": "C32 — Calls: After Decline (Priya refunded)",
+    "section": "bookings",
+    "x": 16498,
+    "y": 7396,
+    "width": 1440,
+    "height": 1202,
+    "slug": "bookings--c32-calls-after-decline-priya-refunded--3-4414"
+  },
+  {
+    "id": "3:4641",
+    "name": "C36 — Calls: Decline · Fan (Modal)",
+    "section": "bookings",
+    "x": 14279,
+    "y": 7454,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c36-calls-decline-fan-modal--3-4641"
+  },
+  {
+    "id": "3:4941",
+    "name": "C49 — Calls: Upcoming call · More menu (⋯)",
+    "section": "bookings",
+    "x": 18678,
+    "y": 7396,
+    "width": 1440,
+    "height": 1202,
+    "slug": "bookings--c49-calls-upcoming-call-more-menu--3-4941"
+  },
+  {
+    "id": "3:5189",
+    "name": "C48 — Calls: Join window open (10 min before)",
+    "section": "bookings",
+    "x": 5477,
+    "y": 7412,
+    "width": 1440,
+    "height": 1202,
+    "slug": "bookings--c48-calls-join-window-open-10-min-before--3-5189"
+  },
+  {
+    "id": "3:5424",
+    "name": "C50 — Calls: Call has started (Join now)",
+    "section": "bookings",
+    "x": 7935,
+    "y": 7412,
+    "width": 1440,
+    "height": 1202,
+    "slug": "bookings--c50-calls-call-has-started-join-now--3-5424"
+  },
+  {
+    "id": "3:5659",
+    "name": "C51 — Any page: Upcoming call notification (10 min before)",
+    "section": "bookings",
+    "x": 5550,
+    "y": 9599,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c51-any-page-upcoming-call-notification-10-min-before--3-5659"
+  },
+  {
+    "id": "3:5774",
+    "name": "C51b — Any page: Call started notification",
+    "section": "bookings",
+    "x": 7732,
+    "y": 9599,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c51b-any-page-call-started-notification--3-5774"
+  },
+  {
+    "id": "3:5893",
+    "name": "C26 — Availability: Copy hours (Popover)",
+    "section": "bookings",
+    "x": -5339,
+    "y": 9504,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c26-availability-copy-hours-popover--3-5893"
+  },
+  {
+    "id": "3:6140",
+    "name": "C25 — Availability: + Add hours (inline edit)",
+    "section": "bookings",
+    "x": -7214,
+    "y": 9475,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c25-availability-add-hours-inline-edit--3-6140"
+  },
+  {
+    "id": "3:6382",
+    "name": "C0 (alt) — Bookings: First-time intro (Hero + Get started)",
+    "section": "bookings",
+    "x": -8678,
+    "y": 7446,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c0-alt-bookings-first-time-intro-hero-get-started--3-6382"
+  },
+  {
+    "id": "3:6514",
+    "name": "C5 — Calls: Availability & pricing · Availability tab",
+    "section": "bookings",
+    "x": -6215,
+    "y": 7446,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c5-calls-availability-pricing-availability-tab--3-6514"
+  },
+  {
+    "id": "3:6744",
+    "name": "C26b — Availability: Copy again (days already match)",
+    "section": "bookings",
+    "x": -3387,
+    "y": 9475,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c26b-availability-copy-again-days-already-match--3-6744"
+  },
+  {
+    "id": "3:7002",
+    "name": "C40 — Availability: Save · Saving…",
+    "section": "bookings",
+    "x": -995,
+    "y": 7479,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c40-availability-save-saving--3-7002"
+  },
+  {
+    "id": "3:7215",
+    "name": "C40b — Availability: Save · Changes saved (Toast)",
+    "section": "bookings",
+    "x": 1479,
+    "y": 7467,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c40b-availability-save-changes-saved-toast--3-7215"
+  },
+  {
+    "id": "3:7424",
+    "name": "C41 — Availability: Unsaved changes (Modal)",
+    "section": "bookings",
+    "x": -1079,
+    "y": 9613,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c41-availability-unsaved-changes-modal--3-7424"
+  },
+  {
+    "id": "3:7660",
+    "name": "C42 — Availability: Switching tab with unsaved changes (Modal)",
+    "section": "bookings",
+    "x": 872,
+    "y": 9608,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c42-availability-switching-tab-with-unsaved-changes-modal--3-7660"
+  },
+  {
+    "id": "3:7970",
+    "name": "C27 — Availability: Add unavailable days (Modal)",
+    "section": "bookings",
+    "x": -7190,
+    "y": 11228,
+    "width": 1440,
+    "height": 1024,
+    "slug": "bookings--c27-availability-add-unavailable-days-modal--3-7970"
+  }
+]

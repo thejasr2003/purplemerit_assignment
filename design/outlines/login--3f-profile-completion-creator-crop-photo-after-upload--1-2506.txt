@@ -1,0 +1,50 @@
+3f — Profile Completion (Creator) — Crop Photo (After Upload) [FRAME] 0,0 1440x960 | fill #ffffff,IMG:ecdb63d5 | fx BACKGROUND_BLUR0
+  Desktop - 2 [FRAME] 0,0 1440x1024 | fill #ffffff@0.5 | fx BACKGROUND_BLUR18.600000381469727
+  Card [FRAME] 500,222 440x580 | VERTICAL gap24 p48/40/48/40 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r16 | fx 0/4/16/0 #000000/0.06
+    Complete your profile [TEXT] 572,271 297x34 | "Complete your profile" | Inter 700 28/33.9 ls0 CENTER | fill #353241
+    This is how fans will see you. [TEXT] 625,329 191x17 | "This is how fans will see you." | Inter 400 14/16.9 ls0 CENTER | fill #5f5f69
+    Avatar Upload [FRAME] 686,370 68x68
+      Avatars [INSTANCE] 686,370 64x64 | VERTICAL gap0 p0/0/0/0 CENTER/CENTER | fill #d9d9d9 | r1000
+        user-01 [INSTANCE] 702,386 32x32
+          Icon [VECTOR] 709,390 19x24 | stroke #808080 2.6666667461395264C | r0/0/0/0
+      Ellipse [ELLIPSE] 730,414 22x22 | fill #353241
+      + [TEXT] 730,414 22x22 | "+" | Inter 700 14/16.9 ls0 CENTER | fill #ffffff
+    Field Row — Name [FRAME] 541,462 358x78 | HORIZONTAL gap12 p0/0/0/0 / | fill #ffffff
+      Field — First Name [FRAME] 541,462 173x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+        First Name [TEXT] 541,462 68x16 | "First Name" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+        Textfield [INSTANCE] 541,484 173x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+          Label [TEXT] 557,500 141x24 | "Aanya" | Inter 400 16/24 ls0 LEFT | fill #353241
+      Field — Last Name [FRAME] 726,462 173x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+        Last Name [TEXT] 726,462 67x16 | "Last Name" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+        Textfield [INSTANCE] 726,484 173x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+          Label [TEXT] 742,500 141x24 | "Kapoor" | Inter 400 16/24 ls0 LEFT | fill #353241
+    Field — Username [FRAME] 541,564 358x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+      Username [TEXT] 541,564 64x16 | "Username" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+      Textfield [INSTANCE] 541,586 358x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+        Label [TEXT] 557,602 326x24 | "aanya" | Inter 400 16/24 ls0 LEFT | fill #353241
+    creators.app/aanya [TEXT] 665,666 110x15 | "creators.app/aanya" | Inter 400 12/14.5 ls0 LEFT | fill #6c6c77
+    Button [INSTANCE] 541,705 358x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #18171d | r8
+      Button [TEXT] 685,717 70x24 | "Continue" | Inter 500 16/24 ls0 LEFT | fill #ffffff
+  Scrim [RECTANGLE] 0,0 1440x960 | fill #ffffff@0.17
+  Crop Photo Card [FRAME] 500,160 440x647 | VERTICAL gap20 p32/32/32/32 /CENTER | fill #ffffff | r20 | fx 0/12/40/0 #000000/0.25
+    Crop your photo [TEXT] 633,192 175x27 | "Crop your photo" | Inter 700 22/26.6 ls0 LEFT | fill #353241
+    For best results, use a PNG or JPG image at least 300 × 300px. [TEXT] 532,239 376x32 | "For best results, use a PNG or JPG image at least 300 × 300px." | Inter 400 13/15.7 ls0 CENTER | fill #5f5f69
+    Crop Preview [FRAME] 532,291 376x376 | fill IMG:263b3c04 | r12
+      Rectangle [RECTANGLE] 490,249 460x460
+      Crop Ring Dim [ELLIPSE] 532,291 376x376 | fill #000000@0
+      Crop Ring [ELLIPSE] 580,339 280x280 | stroke #ffffff 2I | fx 0/0/0/2000 #000000/0.3
+    Zoom Slider [FRAME] 532,687 376x20 | fill #ffffff
+      Icon/Image [INSTANCE] 532,689 16x16
+        Image [INSTANCE] 532,689 16x16
+          Vector [VECTOR] 534,692 13x11 | fill #353241
+      Track [FRAME] 562,695 312x4 | fill #e2e0e6 | r999
+        Ellipse [ELLIPSE] 637,688 18x18 | fill #ffffff | stroke #17171c,#000000@0.2 1.5I | fx 0/1/3/0 #000000/0.15
+      Icon/Image [INSTANCE] 888,687 20x20
+        Image [INSTANCE] 888,687 20x20
+          Vector [VECTOR] 890,690 16x14 | fill #353241
+      Ellipse 1 [ELLIPSE] 637,688 18x18 | fill #d9d9d9
+    Frame [FRAME] 532,727 376x48 | HORIZONTAL gap12 p0/0/0/0 /CENTER | fill #ffffff
+      Cancel [FRAME] 532,729 158x45 | HORIZONTAL gap0 p14/0/14/0 CENTER/CENTER | fill #ffffff
+        Cancel [TEXT] 588,743 47x17 | "Cancel" | Inter 500 14/16.9 ls0 LEFT | fill #5f5f69
+      Button [INSTANCE] 702,727 206x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #18171d | r8
+        Button [TEXT] 762,739 87x24 | "Save Photo" | Inter 500 16/24 ls0 LEFT | fill #ffffff

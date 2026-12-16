@@ -1,0 +1,41 @@
+/* Design tokens extracted from the Figma JSON (design/outlines/*.txt). Do not eyeball. */
+:root {
+  /* text */
+  --c-ink: #353241;          /* primary text / headings */
+  --c-ink-strong: #18171d;   /* primary button, links */
+  --c-ink-black: #17171c;    /* OTP digits */
+  --c-muted: #5f5f69;        /* secondary text */
+  --c-subtle: #6c6c77;       /* placeholders, helper */
+  --c-disabled-text: #a6a6ad;
+
+  /* surfaces */
+  --c-surface: #ffffff;
+  --c-surface-warm: #fafaf8;   /* social buttons */
+  --c-chip: #f1f0ec;           /* email chip, crop preview */
+  --c-disabled: #e5e5e8;       /* disabled button bg */
+  --c-disabled-strong: #8a8a94;
+
+  /* lines */
+  --c-border: #e2e0e6;
+  --c-divider: #f0eeeb;
+  --c-border-strong: #d0cecb;
+
+  /* brand / status */
+  --c-brand: #592eff;
+  --c-danger: #e5484d;
+  --c-danger-text: #9c2226;
+  --c-success: #16a34a;
+  --c-warning: #b45309;
+
+  /* radius */
+  --r-field: 8px;
+  --r-social: 12px;
+  --r-card-sm: 16px;
+  --r-modal: 20px;
+  --r-card: 24px;
+
+  /* shadows */
+  --sh-auth: 0 4px 12px 0 rgb(0 0 0 / 0.08);
+  --sh-card: 0 4px 16px 0 rgb(0 0 0 / 0.06);
+  --sh-modal: 0 12px 40px 0 rgb(0 0 0 / 0.25);
+}

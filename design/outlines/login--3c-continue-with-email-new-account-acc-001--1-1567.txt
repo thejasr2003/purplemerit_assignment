@@ -1,0 +1,22 @@
+3c — Continue with Email (New Account) — ACC-001 [FRAME] 0,0 1440x960 | fill #ffffff,IMG:ecdb63d5 | fx BACKGROUND_BLUR0
+  Desktop - 2 [FRAME] 0,0 1440x1024 | fill #ffffff@0.5 | fx BACKGROUND_BLUR18.600000381469727
+  Auth Card [FRAME] 440,267 560x453 | VERTICAL gap24 p48/48/48/48 / | fill #ffffff | stroke #e2e0e6 1I | r24 | fx 0/4/12/0 #000000/0.08
+    Back Row [FRAME] 489,316 16x16 | HORIZONTAL gap0 p0/0/0/0 /CENTER
+      Icon/ArrowLeft [INSTANCE] 489,316 16x16
+        ArrowLeft [INSTANCE] 489,316 16x16
+          Vector [VECTOR] 491,319 12x10 | fill #5f5f69
+    Email Chip [FRAME] 489,356 462x56 | HORIZONTAL gap0 p0/16/0/16 SPACE_BETWEEN/CENTER | fill #f1f0ec | r8
+      new.creator@example.com [TEXT] 505,372 197x24 | "new.creator@example.com" | Geist 400 16/24 ls0 LEFT | fill #353241
+      Edit [TEXT] 905,372 30x24 | "Edit" | Geist 600 16/24 ls0 LEFT | fill #18171d
+    Heading Group [FRAME] 489,436 462x56 | VERTICAL gap4 p0/0/0/0 /
+      Create a password [TEXT] 489,436 462x28 | "Create a password" | Geist 500 18/28 ls0 LEFT | fill #353241
+      You're creating a new Creators.app account. [TEXT] 489,468 462x24 | "You're creating a new Creators.app account." | Geist 400 16/24 ls0 LEFT | fill #5f5f69
+    Frame 37 [FRAME] 489,516 462x83 | VERTICAL gap12 p0/0/0/0 /
+      Textfield [INSTANCE] 489,516 462x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+        Label [TEXT] 505,532 430x24 | "Create a password" | Geist 400 16/24 ls0 LEFT | fill #6c6c77
+      Password Requirements [TEXT] 489,584 462x15 | "Use 8+ characters with a mix of letters, numbers & symbols." | Inter 400 12/14.5 ls0 LEFT | fill #6c6c77
+    Button [INSTANCE] 489,623 462x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #e5e5e8 | r8
+      Button [TEXT] 660,635 120x24 | "Create Account" | Geist 600 16/24 ls0 LEFT | fill #a6a6ad
+    Password Visibility Toggle [INSTANCE] 915,534 20x20
+      Eye [INSTANCE] 915,534 20x20
+        Vector [VECTOR] 916,538 19x13 | fill #353241

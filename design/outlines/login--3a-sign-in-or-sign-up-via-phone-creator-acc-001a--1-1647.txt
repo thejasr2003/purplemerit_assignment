@@ -1,0 +1,20 @@
+3a — Sign In or Sign Up via Phone (Creator) — ACC-001a [FRAME] 0,0 1440x960 | fill IMG:ecdb63d5
+  Frame 1 [FRAME] 0,0 1440x960 | fill #ffffff@0.8 | fx BACKGROUND_BLUR4
+  Auth Card [FRAME] 440,262 560x435 | VERTICAL gap0 p0/0/0/0 / | fill #ffffff | stroke #e2e0e6 1I | r24 | fx 0/4/12/0 #000000/0.08
+    Section A [FRAME] 441,263 558x432 | VERTICAL gap24 p48/48/32/48 /CENTER
+      Brand Mark [FRAME] 684,311 72x72 | HORIZONTAL gap0 p0/0/0/0 CENTER/CENTER | fill IMG:ece298d0 | r36
+      Heading Group [FRAME] 489,407 462x56 | VERTICAL gap4 p0/0/0/0 /
+        Welcome to Creators.app [TEXT] 489,407 462x28 | "Welcome to Creators.app" | Geist 600 20/28 ls0 CENTER | fill #353241
+        Please sign in or sign up below. [TEXT] 489,439 462x24 | "Please sign in or sign up below." | Geist 400 16/24 ls0 CENTER | fill #5f5f69
+      Email Row [FRAME] 489,487 462x24 | HORIZONTAL gap0 p0/0/0/0 SPACE_BETWEEN/CENTER
+        Mobile number [TEXT] 489,487 115x24 | "Mobile number" | Geist 600 16/24 ls0 LEFT | fill #353241
+        Mobile Toggle [FRAME] 853,487 98x24 | HORIZONTAL gap6 p0/0/0/0 /CENTER
+          Icon/Envelope [INSTANCE] 853,491 16x16
+            Envelope [INSTANCE] 853,491 16x16
+              Vector [VECTOR] 855,494 13x10 | fill #353241
+          Use Email [TEXT] 875,487 76x24 | "Use Email" | Geist 600 16/24 ls0 LEFT | fill #5f5f69
+      Textfield [INSTANCE] 489,535 462x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+        Label [TEXT] 505,551 430x24 | "+91 00000 00000" | Geist 400 16/24 ls0 LEFT | fill #6c6c77
+      Button [INSTANCE] 489,615 462x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #e5e5e8 | r8
+        Button [TEXT] 678,627 84x24 | "Send Code" | Geist 600 16/24 ls0 LEFT | fill #a6a6ad
+    Divider [RECTANGLE] 441,695 558x1 | fill #f0eeeb

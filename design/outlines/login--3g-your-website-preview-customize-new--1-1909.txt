@@ -1,0 +1,642 @@
+3g — Your Website (Preview + Customize) — New [FRAME] 0,0 1440x1168 | fill #ffffff
+  Here's your website [TEXT] 0,40 1440x36 | "Here's your website" | Inter 700 30/36.3 ls0 CENTER | fill #353241
+  Preview and customize the look — you can always change this later. [TEXT] 0,80 1440x18 | "Preview and customize the look — you can always change this later." | Inter 400 15/18.2 ls0 CENTER | fill #5f5f69
+  Browser Chrome [FRAME] 48,140 800x763 | fill #ffffff | stroke #e2e0e6 1I | r16 | fx 0/8/24/0 #000000/0.08
+    Chrome Bar [FRAME] 48,140 800x44 | HORIZONTAL gap8 p0/0/0/16 /CENTER | fill #f1f0ec
+      Ellipse [ELLIPSE] 64,158 8x8 | fill #d1d1d1
+      Ellipse [ELLIPSE] 80,158 8x8 | fill #d1d1d1
+      Ellipse [ELLIPSE] 96,158 8x8 | fill #d1d1d1
+      Frame [FRAME] 112,150 134x25 | HORIZONTAL gap0 p5/12/5/12 / | fill #ffffff | r999
+        creators.app/aanya [TEXT] 124,155 110x15 | "creators.app/aanya" | Inter 400 12/14.5 ls0 LEFT | fill #6c6c77
+    Site Content [FRAME] 48,184 800x719 | fill #ffffff
+      Rectangle 1 [RECTANGLE] 839,139 9x764 | fill #d9d9d9 | r100
+      Rectangle 1 [RECTANGLE] 840,189 7x51 | fill #8a8a94 | r100
+    1a — Creator Website Home (Desktop) [FRAME] 48,184 791x700 | fill #ffffff
+      Header · Sticky [FRAME] 48,184 791x40 | fill #ffffff | stroke #e2e0e6 0.5493054986000061I
+        Home [TEXT] 70,197 25x11 | "Home" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #353241
+        Rectangle [RECTANGLE] 70,210 25x1 | fill #353241
+        Exclusive [TEXT] 112,197 41x11 | "Exclusive" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #5f5f69
+        Btn · Share [FRAME] 797,194 20x20 | fill #fafaf8 | r9.88749885559082
+          Icon/PaperPlaneTilt [INSTANCE] 803,199 9x9
+            PaperPlaneTilt [INSTANCE] 803,199 9x9
+              Vector [VECTOR] 803,200 8x8 | fill #353241
+        Button [INSTANCE] 743,193 45x27 | HORIZONTAL gap0 p4.394443988800049/13.183332443237305/4.394443988800049/13.183332443237305 /CENTER | fill #592eff | r4.394443988800049
+          Button [TEXT] 757,199 19x14 | "Join" | Geist 600 8.788887977600098/13.2 ls0 LEFT | fill #ffffff
+        Log In [TEXT] 705,202 26x11 | "Log In" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #353241
+      Frame 14 [FRAME] 92,224 703x1847
+        Frame 17 [FRAME] 92,240 211x493 | VERTICAL gap13.732638359069824 p10.986109733581543/0/10.986109733581543/0 /MAX
+          Column 1 · Profile (Hero, CTA, Highlights) [FRAME] 92,251 211x342 | fill #f1f0ec | r13.183333396911621/13.183333396911621/8.788887977600098/8.788887977600098
+            Hero Image · Creator Upload [FRAME] 92,251 211x220 | fill IMG:61f03202 | r13.183333396911621
+              Rectangle [RECTANGLE] 92,364 210x190 | fill GRADIENT_LINEAR
+            Frame 4 [FRAME] 104,442 187x151 | VERTICAL gap8.239583015441895 p0/0/0/0 CENTER/CENTER
+              Frame 3 [FRAME] 158,442 78x79 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Frame 2 [FRAME] 168,442 59x59 | HORIZONTAL gap5.4930548667907715 p3.2958333492279053/3.2958333492279053/3.2958333492279053/3.2958333492279053 / | fill IMG:ece298d0,IMG:30727646 | stroke #592eff 1.6479166746139526I | r29.662498474121094
+                Frame 1 [FRAME] 158,504 78x16 | HORIZONTAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                  Maya Chen [TEXT] 158,504 64x16 | "Maya Chen" | Geist 600 12.084720611572266/15.7 ls0 LEFT | fill #353241
+                  Icon/SealCheck [INSTANCE] 226,507 10x10
+              Yoga teacher & wellness coach · slow living advocate. Sharing what’s helping me build a life that feels good, one mindful step at a time see more [TEXT] 104,528 187x30 | "Yoga teacher & wellness coach · slow living advocate. Sharing what’s helping me build a life that feels good, one mindful step at a time see" | Geist 400 7.690277576446533/10 ls0 CENTER | fill #5f5f69
+              Frame 5 [FRAME] 104,567 187x26 | HORIZONTAL gap2.1972219944000244 p0/0/0/0 CENTER/CENTER
+                Frame 16 [FRAME] 104,567 187x26 | HORIZONTAL gap5.4930548667907715 p0/0/0/0 CENTER/CENTER
+                  Button [INSTANCE] 104,566 91x27 | HORIZONTAL gap0 p4.394443988800049/13.183332443237305/4.394443988800049/13.183332443237305 CENTER/CENTER | fill #592eff | r4.394443988800049
+                  Btn · Connect (Secondary + Icon) [FRAME] 200,567 91x26 | fill #ffffff | stroke #e2e0e6 0.5493054986000061I | r6.5916666984558105
+                    Frame 15 [FRAME] 223,574 46x11 | HORIZONTAL gap2.7465274333953857 p0/0/0/0 CENTER/CENTER
+                      Connect [TEXT] 223,574 36x11 | "Connect" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #353241
+                      Icon/CaretDown [INSTANCE] 261,576 8x8
+          Frame 13 [FRAME] 92,606 211x79 | VERTICAL gap9.88749885559082 p6.5916666984558105/6.5916666984558105/6.5916666984558105/6.5916666984558105 / | fill #f1f0ec | r8.788887977600098
+            Highlights [TEXT] 99,613 198x13 | "Highlights" | Geist 600 9.88749885559082/12.9 ls0 LEFT | fill #353241
+            Frame 12 [FRAME] 99,636 198x43 | HORIZONTAL gap4.394443988800049 p0/0/0/0 /CENTER
+              Frame 6 [FRAME] 99,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 99,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Yoga [TEXT] 99,672 33x7 | "Yoga" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+              Frame 7 [FRAME] 136,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 136,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Recipes [TEXT] 136,672 33x7 | "Recipes" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+              Frame 8 [FRAME] 173,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 173,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Studio [TEXT] 173,672 33x7 | "Studio" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+              Frame 9 [FRAME] 211,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 211,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Q&A [TEXT] 211,672 33x7 | "Q&A" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+              Frame 10 [FRAME] 248,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 248,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Travel [TEXT] 248,672 33x7 | "Travel" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+              Frame 11 [FRAME] 285,636 33x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /CENTER
+                Btn · Share [FRAME] 285,636 33x33 | fill IMG:ece298d0 | r6.5916666984558105
+                Tips [TEXT] 285,672 33x7 | "Tips" | Geist 500 5.4930548667907715/7.1 ls0 CENTER | fill #5f5f69
+        Column 2 · Posts Feed [FRAME] 316,240 302x1839 | VERTICAL gap7.690277576446533 p10.986109733581543/0/0/0 /
+          Content Filter Row [FRAME] 316,251 152x21 | HORIZONTAL gap5.4930548667907715 p0/0/0/0 /
+            Frame [FRAME] 316,251 27x21 | HORIZONTAL gap0 p4.94374942779541/8.788887977600098/4.94374942779541/8.788887977600098 CENTER/CENTER | fill #353241 | r9.88749885559082
+              All [TEXT] 324,256 10x10 | "All" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #ffffff
+            Frame [FRAME] 348,251 72x21 | HORIZONTAL gap0 p4.94374942779541/8.788887977600098/4.94374942779541/8.788887977600098 CENTER/CENTER | fill #ffffff | stroke #e2e0e6 0.5493054986000061I | r9.88749885559082
+              Members Only [TEXT] 357,256 54x10 | "Members Only" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #5f5f69
+            Frame [FRAME] 426,251 42x21 | HORIZONTAL gap0 p4.94374942779541/8.788887977600098/4.94374942779541/8.788887977600098 CENTER/CENTER | fill #ffffff | stroke #e2e0e6 0.5493054986000061I | r9.88749885559082
+              Public [TEXT] 435,256 23x10 | "Public" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #5f5f69
+          Frame [FRAME] 316,280 66x13
+            Recent [TEXT] 316,280 28x11 | "Recent" | Geist 600 8.239583015441895/10.7 ls0 LEFT | fill #353241
+          Post · Carousel · Public [FRAME] 316,300 302x227 | VERTICAL gap6.5916666984558105 p0/0/0/0 /
+            Frame [FRAME] 316,300 302x11
+              1h ago [TEXT] 353,302 21x9 | "1h ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+              Frame 18 [FRAME] 316,301 34x9 | HORIZONTAL gap2.7465274333953857 p0/0/0/0 /CENTER
+                Icon/PushPin [INSTANCE] 316,302 7x7
+                  PushPin [INSTANCE] 316,302 9x9
+                Pinned [TEXT] 325,301 24x9 | "Pinned" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Multi-Image Grid · 7 images [FRAME] 316,318 302x187 | fill #ffffff | r8.788887977600098
+              Frame [FRAME] 316,318 175x187 | fill #d0cecb
+                Icon/Image [INSTANCE] 397,405 13x13
+                  Image [INSTANCE] 397,405 13x13
+              Frame [FRAME] 492,318 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 518,359 11x11
+                  Image [INSTANCE] 518,359 11x11
+              Frame [FRAME] 556,318 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 582,359 11x11
+                  Image [INSTANCE] 582,359 11x11
+              Frame [FRAME] 492,413 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 518,453 11x11
+                  Image [INSTANCE] 518,453 11x11
+              Frame [FRAME] 556,413 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 582,453 11x11
+                  Image [INSTANCE] 582,453 11x11
+                Rectangle [RECTANGLE] 556,413 62x93 | fill #000000@0.6
+                +3 [TEXT] 579,450 16x17 | "+3" | Geist 600 13.183333396911621/17.1 ls0 LEFT | fill #ffffff
+            Sunday market haul + what’s in my studio bag this week [TEXT] 316,511 302x11 | "Sunday market haul + what’s in my studio bag this week" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,535 302x1 | fill #f0eeeb
+          Post · Text · Public [FRAME] 316,543 302x67
+            Frame [FRAME] 316,543 302x11
+              2h ago [TEXT] 316,544 23x9 | "2h ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Three things I wish someone told me before my first year of teaching yoga: your body will not look like your students’ bodies, rest is a practice not a reward, and the... [TEXT] 316,559 302x33 | "Three things I wish someone told me before my first year of teaching yoga: your body will not look like your students’ bodies, rest is a pra" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+            see more [TEXT] 316,597 32x9 | "see more" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #18171d
+          Rectangle [RECTANGLE] 316,618 302x1 | fill #f0eeeb
+          Post · Photo · Public [FRAME] 316,626 302x227
+            Frame [FRAME] 316,626 302x11
+              5h ago [TEXT] 316,627 23x9 | "5h ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Multi-Image Grid · 3 images [FRAME] 316,642 302x187 | fill #ffffff | r8.788887977600098
+              Frame [FRAME] 316,642 175x187 | fill #d0cecb
+                Icon/Image [INSTANCE] 397,728 13x13
+                  Image [INSTANCE] 397,728 13x13
+              Frame [FRAME] 492,642 125x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 548,681 13x13
+                  Image [INSTANCE] 548,681 13x13
+              Frame [FRAME] 492,736 125x92 | fill #d0cecb
+                Icon/Image [INSTANCE] 548,776 13x13
+                  Image [INSTANCE] 548,776 13x13
+            Studio shoot [TEXT] 316,837 302x11 | "Studio shoot" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,861 302x1 | fill #f0eeeb
+          Post · VideoPortrait · Public [FRAME] 316,869 302x282
+            Frame [FRAME] 316,869 302x11
+              18h ago [TEXT] 316,870 26x9 | "18h ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Reel Media Row · centered, height-capped [FRAME] 316,884 302x242
+              Reel Media · 9:16 (uncropped, height-capped) [FRAME] 398,884 136x242 | fill #242429 | r8.788887977600098
+                Icon/VideoCamera [INSTANCE] 459,998 14x14
+                  VideoCamera [INSTANCE] 459,998 14x14
+                Ellipse [ELLIPSE] 452,991 29x29 | fill #ffffff@0.92
+                Icon/Play [INSTANCE] 464,1000 10x10
+                  Play [INSTANCE] 464,1000 9x9
+                Frame [FRAME] 503,1106 25x13 | HORIZONTAL gap0 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 / | fill #000000@0.55 | r3.8451387882232666
+                  0:48 [TEXT] 508,1108 15x9 | "0:48" | Geist 600 6.5916666984558105/8.6 ls0 LEFT | fill #ffffff
+            Quick tip: reset your breath before a hard set [TEXT] 316,1135 302x11 | "Quick tip: reset your breath before a hard set" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1158 302x1 | fill #f0eeeb
+          Post · Text · Public [FRAME] 316,1167 302x31
+            Frame [FRAME] 316,1167 302x12 | HORIZONTAL gap253.22984313964844 p0/0/0/0 SPACE_BETWEEN/CENTER
+              20h ago [TEXT] 316,1168 28x9 | "20h ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+              Frame [FRAME] 580,1167 38x12 | HORIZONTAL gap0 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 / | fill #e6ecff | r3.8451387882232666
+                New Post [TEXT] 585,1169 28x8 | "New Post" | Geist 600 6.042360305786133/7.9 ls0 LEFT | fill #3753ca
+            “Zone 2 cardio this week — who’s in?” [TEXT] 316,1182 302x11 | "“Zone 2 cardio this week — who’s in?”" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1206 302x1 | fill #f0eeeb
+          Post · VideoLandscape · PPV [FRAME] 316,1214 302x210
+            Frame [FRAME] 316,1214 302x12 | HORIZONTAL gap236.20138549804688 p0/0/0/0 SPACE_BETWEEN/CENTER
+              2 days ago [TEXT] 316,1216 36x9 | "2 days ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+              Frame [FRAME] 588,1214 30x12 | HORIZONTAL gap2.1972219944000244 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 CENTER/CENTER | fill #fce9e9 | r3.8451387882232666
+                Icon/Lock [INSTANCE] 592,1217 6x6
+                  Lock [INSTANCE] 592,1217 6x6
+                PPV [TEXT] 601,1216 12x8 | "PPV" | Geist 600 6.042360305786133/7.9 ls0 LEFT | fill #9c2227
+            Video Media · 16:9 [FRAME] 316,1229 302x170 | fill #242429 | r8.788887977600098
+              Icon/VideoCamera [INSTANCE] 458,1306 16x16
+                VideoCamera [INSTANCE] 458,1306 16x16
+                  Vector [VECTOR] 459,1310 15x9 | fill #666673
+              Rectangle [RECTANGLE] 316,1229 302x170 | fill #000000@0.42
+              Ellipse [ELLIPSE] 404,1344 1x1 | fill #ffffff@0.69
+              Ellipse [ELLIPSE] 560,1255 2x2 | fill #ffffff@0.38
+              Ellipse [ELLIPSE] 562,1312 1x1 | fill #ffd98c@0.7
+              Ellipse [ELLIPSE] 541,1259 2x2 | fill #ffd98c@0.31
+              Ellipse [ELLIPSE] 321,1266 1x1 | fill #ffd98c@0.63
+              Ellipse [ELLIPSE] 450,1383 2x2 | fill #ffffff@0.43
+              Ellipse [ELLIPSE] 426,1281 2x2 | fill #ffffff@0.68
+              Ellipse [ELLIPSE] 440,1278 1x1 | fill #ffffff@0.36
+              Ellipse [ELLIPSE] 604,1292 2x2 | fill #ffffff@0.38
+              Ellipse [ELLIPSE] 386,1257 2x2 | fill #ffd98c@0.74
+              Ellipse [ELLIPSE] 341,1302 2x2 | fill #ffffff@0.71
+              Ellipse [ELLIPSE] 450,1387 1x1 | fill #ffd98c@0.61
+              Ellipse [ELLIPSE] 445,1367 1x1 | fill #ffffff@0.54
+              Ellipse [ELLIPSE] 350,1355 2x2 | fill #ffd98c@0.64
+              Ellipse [ELLIPSE] 612,1346 1x1 | fill #ffd98c@0.61
+              Ellipse [ELLIPSE] 328,1290 2x2 | fill #ffffff@0.67
+              Ellipse [ELLIPSE] 492,1281 2x2 | fill #ffffff@0.73
+              Ellipse [ELLIPSE] 514,1352 1x1 | fill #ffffff@0.42
+              Ellipse [ELLIPSE] 361,1376 2x2 | fill #ffd98c@0.64
+              Ellipse [ELLIPSE] 491,1263 2x2 | fill #ffd98c@0.49
+              Ellipse [ELLIPSE] 481,1249 2x2 | fill #ffffff@0.65
+              Ellipse [ELLIPSE] 568,1303 2x2 | fill #ffd98c@0.48
+              Ellipse [ELLIPSE] 372,1314 2x2 | fill #ffffff@0.5
+              Ellipse [ELLIPSE] 541,1389 2x2 | fill #ffffff@0.78
+              Ellipse [ELLIPSE] 374,1253 1x1 | fill #ffd98c@0.8
+              Ellipse [ELLIPSE] 462,1281 1x1 | fill #ffd98c@0.27
+              Ellipse [ELLIPSE] 416,1281 2x2 | fill #ffd98c@0.31
+              Ellipse [ELLIPSE] 404,1240 2x2 | fill #ffd98c@0.53
+              Ellipse [ELLIPSE] 484,1346 2x2 | fill #ffffff@0.39
+              Ellipse [ELLIPSE] 432,1275 2x2 | fill #ffffff@0.39
+              Ellipse [ELLIPSE] 384,1278 2x2 | fill #ffffff@0.27
+              Ellipse [ELLIPSE] 463,1353 2x2 | fill #ffffff@0.36
+              Ellipse [ELLIPSE] 615,1386 1x1 | fill #ffffff@0.52
+              Ellipse [ELLIPSE] 339,1381 1x1 | fill #ffd98c@0.63
+              Ellipse [ELLIPSE] 426,1320 2x2 | fill #ffd98c@0.76
+              Ellipse [ELLIPSE] 388,1291 1x1 | fill #ffffff@0.74
+              Ellipse [ELLIPSE] 593,1395 1x1 | fill #ffffff@0.54
+              Ellipse [ELLIPSE] 396,1257 1x1 | fill #ffffff@0.56
+              Ellipse [ELLIPSE] 377,1340 2x2 | fill #ffd98c@0.54
+              Ellipse [ELLIPSE] 570,1333 2x2 | fill #ffffff@0.6
+              Ellipse [ELLIPSE] 398,1349 1x1 | fill #ffd98c@0.33
+              Ellipse [ELLIPSE] 608,1380 1x1 | fill #ffd98c@0.53
+              Ellipse [ELLIPSE] 597,1379 2x2 | fill #ffffff@0.32
+              Ellipse [ELLIPSE] 458,1271 2x2 | fill #ffffff@0.69
+              Ellipse [ELLIPSE] 503,1256 1x1 | fill #ffffff@0.74
+              Ellipse [ELLIPSE] 398,1377 2x2 | fill #ffffff@0.27
+              Ellipse [ELLIPSE] 602,1375 2x2 | fill #ffd98c@0.57
+              Ellipse [ELLIPSE] 390,1317 2x2 | fill #ffd98c@0.68
+              Ellipse [ELLIPSE] 600,1343 1x1 | fill #ffffff@0.51
+              Ellipse [ELLIPSE] 552,1339 1x1 | fill #ffffff@0.58
+              Ellipse [ELLIPSE] 594,1244 1x1 | fill #ffd98c@0.39
+              Ellipse [ELLIPSE] 324,1289 1x1 | fill #ffffff@0.54
+              Ellipse [ELLIPSE] 335,1344 2x2 | fill #ffffff@0.75
+              Ellipse [ELLIPSE] 538,1385 1x1 | fill #ffd98c@0.46
+              Ellipse [ELLIPSE] 499,1231 2x2 | fill #ffd98c@0.4
+              Ellipse [ELLIPSE] 576,1237 2x2 | fill #ffd98c@0.58
+              Ellipse [ELLIPSE] 548,1250 1x1 | fill #ffd98c@0.39
+              Ellipse [ELLIPSE] 548,1350 1x1 | fill #ffffff@0.68
+              Ellipse [ELLIPSE] 399,1368 1x1 | fill #ffd98c@0.67
+              Ellipse [ELLIPSE] 348,1357 2x2 | fill #ffd98c@0.79
+              Ellipse [ELLIPSE] 495,1322 2x2 | fill #ffffff@0.34
+              Ellipse [ELLIPSE] 430,1246 2x2 | fill #ffd98c@0.51
+              Ellipse [ELLIPSE] 565,1385 2x2 | fill #ffffff@0.58
+              Ellipse [ELLIPSE] 367,1332 2x2 | fill #ffffff@0.52
+              Ellipse [ELLIPSE] 394,1391 1x1 | fill #ffffff@0.71
+              Ellipse [ELLIPSE] 323,1347 1x1 | fill #ffffff@0.37
+              Ellipse [ELLIPSE] 489,1394 1x1 | fill #ffd98c@0.7
+              Ellipse [ELLIPSE] 616,1310 1x1 | fill #ffffff@0.75
+              Ellipse [ELLIPSE] 547,1256 1x1 | fill #ffd98c@0.76
+              Ellipse [ELLIPSE] 585,1352 1x1 | fill #ffffff@0.4
+              Ellipse [ELLIPSE] 519,1355 2x2 | fill #ffffff@0.68
+              Ellipse [ELLIPSE] 361,1297 1x1 | fill #ffd98c@0.69
+              Ellipse [ELLIPSE] 380,1389 2x2 | fill #ffffff@0.76
+              Ellipse [ELLIPSE] 430,1371 2x2 | fill #ffffff@0.56
+              Ellipse [ELLIPSE] 392,1313 2x2 | fill #ffffff@0.75
+              Ellipse [ELLIPSE] 500,1352 1x1 | fill #ffffff@0.71
+              Ellipse [ELLIPSE] 375,1374 2x2 | fill #ffffff@0.41
+              Ellipse [ELLIPSE] 364,1320 1x1 | fill #ffffff@0.45
+              Ellipse [ELLIPSE] 368,1252 2x2 | fill #ffffff@0.32
+              Ellipse [ELLIPSE] 377,1376 1x1 | fill #ffffff@0.29
+              Ellipse [ELLIPSE] 602,1331 2x2 | fill #ffffff@0.37
+              Ellipse [ELLIPSE] 611,1274 2x2 | fill #ffd98c@0.72
+              Ellipse [ELLIPSE] 461,1391 2x2 | fill #ffffff@0.25
+              Ellipse [ELLIPSE] 531,1361 1x1 | fill #ffd98c@0.57
+              Ellipse [ELLIPSE] 353,1263 2x2 | fill #ffffff@0.3
+              Ellipse [ELLIPSE] 353,1267 1x1 | fill #ffd98c@0.33
+              Ellipse [ELLIPSE] 475,1254 2x2 | fill #ffd98c@0.53
+              Ellipse [ELLIPSE] 521,1233 1x1 | fill #ffd98c@0.77
+              Ellipse [ELLIPSE] 378,1351 2x2 | fill #ffffff@0.58
+              Ellipse [ELLIPSE] 461,1362 2x2 | fill #ffffff@0.32
+              Ellipse [ELLIPSE] 536,1365 2x2 | fill #ffd98c@0.52
+              Ellipse [ELLIPSE] 561,1324 1x1 | fill #ffd98c@0.49
+              Ellipse [ELLIPSE] 512,1362 2x2 | fill #ffffff@0.51
+              Ellipse [ELLIPSE] 426,1339 2x2 | fill #ffffff@0.7
+              Ellipse [ELLIPSE] 325,1366 2x2 | fill #ffffff@0.65
+              Ellipse [ELLIPSE] 355,1269 2x2 | fill #ffffff@0.61
+              Ellipse [ELLIPSE] 517,1336 1x1 | fill #ffffff@0.25
+              Ellipse [ELLIPSE] 598,1323 2x2 | fill #ffd98c@0.57
+              Ellipse [ELLIPSE] 614,1264 2x2 | fill #ffd98c@0.66
+              Ellipse [ELLIPSE] 530,1369 2x2 | fill #ffffff@0.32
+              Ellipse [ELLIPSE] 504,1379 1x1 | fill #ffffff@0.3
+              Ellipse [ELLIPSE] 413,1361 2x2 | fill #ffffff@0.72
+              Ellipse [ELLIPSE] 493,1286 2x2 | fill #ffffff@0.4
+              Ellipse [ELLIPSE] 366,1377 2x2 | fill #ffffff@0.41
+              Ellipse [ELLIPSE] 379,1238 2x2 | fill #ffffff@0.26
+              Ellipse [ELLIPSE] 431,1268 1x1 | fill #ffd98c@0.54
+              Ellipse [ELLIPSE] 513,1334 1x1 | fill #ffffff@0.42
+              Ellipse [ELLIPSE] 535,1246 2x2 | fill #ffffff@0.45
+              Ellipse [ELLIPSE] 368,1328 1x1 | fill #ffd98c@0.79
+              Ellipse [ELLIPSE] 366,1262 1x1 | fill #ffffff@0.37
+              Ellipse [ELLIPSE] 609,1230 1x1 | fill #ffffff@0.77
+              Ellipse [ELLIPSE] 329,1313 2x2 | fill #ffd98c@0.64
+              Ellipse [ELLIPSE] 551,1343 2x2 | fill #ffffff@0.3
+              Ellipse [ELLIPSE] 321,1373 1x1 | fill #ffd98c@0.73
+              Ellipse [ELLIPSE] 339,1237 1x1 | fill #ffffff@0.69
+              Ellipse [ELLIPSE] 495,1257 1x1 | fill #ffd98c@0.26
+              Ellipse [ELLIPSE] 601,1351 2x2 | fill #ffffff@0.36
+              Ellipse [ELLIPSE] 424,1283 2x2 | fill #ffd98c@0.43
+              Ellipse [ELLIPSE] 521,1352 2x2 | fill #ffffff@0.29
+              Ellipse [ELLIPSE] 571,1348 2x2 | fill #ffffff@0.27
+              Ellipse [ELLIPSE] 608,1295 2x2 | fill #ffd98c@0.46
+              Icon/Lock [INSTANCE] 460,1292 13x13
+                Lock [INSTANCE] 460,1292 13x13
+                  Vector [VECTOR] 462,1293 10x11 | fill #ffffff
+              Frame [FRAME] 434,1312 65x21 | HORIZONTAL gap3.2958333492279053 p5.4930548667907715/8.788887977600098/5.4930548667907715/8.788887977600098 CENTER/CENTER | fill #ffffff | r5.4930548667907715
+                Unlock · ₹99 [TEXT] 443,1317 47x10 | "Unlock · ₹99" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #353241
+              Frame [FRAME] 584,1377 25x13 | HORIZONTAL gap0 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 / | fill #000000@0.55 | r3.8451387882232666
+                0:32 [TEXT] 589,1379 15x9 | "0:32" | Geist 600 6.5916666984558105/8.6 ls0 LEFT | fill #ffffff
+              Frame [FRAME] 324,1238 24x13 | HORIZONTAL gap0 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 / | fill #000000@0.55 | r3.8451387882232666
+                16:9 [TEXT] 329,1240 14x9 | "16:9" | Geist 600 6.5916666984558105/8.6 ls0 LEFT | fill #ffffff
+            Full studio walkthrough + gear list (members bonus cut) [TEXT] 316,1408 302x11 | "Full studio walkthrough + gear list (members bonus cut)" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1431 302x1 | fill #f0eeeb
+          Post · Poll · Public [FRAME] 316,1440 302x90
+            Frame [FRAME] 316,1440 302x11
+              2d ago [TEXT] 316,1441 23x9 | "2d ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Frame [FRAME] 316,1455 302x22 | fill #f0eeeb | r5.4930548667907715
+              Rectangle [RECTANGLE] 316,1455 198x22 | fill #592eff@0.14 | r5.4930548667907715
+              HIIT [TEXT] 323,1461 14x10 | "HIIT" | Geist 500 7.690277576446533/10 ls0 LEFT | fill #353241
+              62% [TEXT] 598,1461 15x9 | "62%" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #5f5f69
+            Frame [FRAME] 316,1483 302x22 | fill #f0eeeb | r5.4930548667907715
+              Rectangle [RECTANGLE] 316,1483 121x22 | fill #592eff@0.14 | r5.4930548667907715
+              Yoga Flow [TEXT] 323,1489 37x10 | "Yoga Flow" | Geist 500 7.690277576446533/10 ls0 LEFT | fill #353241
+              38% [TEXT] 597,1489 16x9 | "38%" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #5f5f69
+            Which workout style should I cover next week? [TEXT] 316,1513 302x11 | "Which workout style should I cover next week?" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1537 302x1 | fill #f0eeeb
+          Post · Photo · Members [FRAME] 316,1545 302x227
+            Frame [FRAME] 316,1545 302x12 | HORIZONTAL gap220.82083129882812 p0/0/0/0 /CENTER
+              4 days ago [TEXT] 316,1547 36x9 | "4 days ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+              Frame [FRAME] 572,1545 38x12 | HORIZONTAL gap2.1972219944000244 p2.1972219944000244/4.94374942779541/2.1972219944000244/4.94374942779541 CENTER/CENTER | fill #fcf2e0 | r3.8451387882232666
+                Members [TEXT] 577,1547 28x8 | "Members" | Geist 600 6.042360305786133/7.9 ls0 LEFT | fill #8a5b0a
+            Multi-Image Grid · 5 images · Locked [FRAME] 316,1561 302x187 | fill #ffffff | r8.788887977600098
+              Frame [FRAME] 316,1561 175x187 | fill #d0cecb
+                Icon/Image [INSTANCE] 397,1647 13x13
+                  Image [INSTANCE] 397,1647 13x13
+                Rectangle [RECTANGLE] 316,1561 175x187 | fill #000000@0.42
+                Ellipse [ELLIPSE] 430,1577 2x2 | fill #ffffff@0.55
+                Ellipse [ELLIPSE] 429,1737 2x2 | fill #ffd98c@0.64
+                Ellipse [ELLIPSE] 322,1595 2x2 | fill #ffffff@0.33
+                Ellipse [ELLIPSE] 430,1666 2x2 | fill #ffd98c@0.54
+                Ellipse [ELLIPSE] 397,1718 2x2 | fill #ffd98c@0.5
+                Ellipse [ELLIPSE] 414,1593 2x2 | fill #ffd98c@0.31
+                Ellipse [ELLIPSE] 320,1601 1x1 | fill #ffd98c@0.65
+                Ellipse [ELLIPSE] 375,1734 2x2 | fill #ffffff@0.68
+                Ellipse [ELLIPSE] 404,1570 2x2 | fill #ffffff@0.63
+                Ellipse [ELLIPSE] 460,1581 1x1 | fill #ffffff@0.38
+                Ellipse [ELLIPSE] 376,1617 1x1 | fill #ffffff@0.68
+                Ellipse [ELLIPSE] 480,1726 2x2 | fill #ffffff@0.77
+                Ellipse [ELLIPSE] 344,1623 2x2 | fill #ffffff@0.32
+                Ellipse [ELLIPSE] 416,1566 1x1 | fill #ffd98c@0.54
+                Ellipse [ELLIPSE] 485,1708 1x1 | fill #ffd98c@0.8
+                Ellipse [ELLIPSE] 333,1740 2x2 | fill #ffffff@0.52
+                Ellipse [ELLIPSE] 334,1597 1x1 | fill #ffffff@0.3
+                Ellipse [ELLIPSE] 430,1714 2x2 | fill #ffd98c@0.75
+                Ellipse [ELLIPSE] 443,1581 2x2 | fill #ffd98c@0.47
+                Ellipse [ELLIPSE] 320,1724 2x2 | fill #ffd98c@0.57
+                Ellipse [ELLIPSE] 333,1577 2x2 | fill #ffd98c@0.66
+                Ellipse [ELLIPSE] 340,1714 2x2 | fill #ffd98c@0.77
+                Ellipse [ELLIPSE] 387,1595 2x2 | fill #ffffff@0.29
+                Ellipse [ELLIPSE] 379,1681 1x1 | fill #ffd98c@0.59
+                Ellipse [ELLIPSE] 386,1600 1x1 | fill #ffffff@0.37
+                Ellipse [ELLIPSE] 377,1593 2x2 | fill #ffd98c@0.6
+                Ellipse [ELLIPSE] 410,1670 2x2 | fill #ffd98c@0.58
+                Ellipse [ELLIPSE] 422,1624 1x1 | fill #ffd98c@0.41
+                Ellipse [ELLIPSE] 477,1736 1x1 | fill #ffffff@0.45
+                Ellipse [ELLIPSE] 441,1562 1x1 | fill #ffd98c@0.68
+                Ellipse [ELLIPSE] 462,1616 2x2 | fill #ffd98c@0.39
+                Ellipse [ELLIPSE] 355,1666 2x2 | fill #ffd98c@0.43
+                Ellipse [ELLIPSE] 486,1741 2x2 | fill #ffd98c@0.37
+                Ellipse [ELLIPSE] 348,1593 1x1 | fill #ffffff@0.35
+                Ellipse [ELLIPSE] 372,1587 2x2 | fill #ffffff@0.6
+                Ellipse [ELLIPSE] 386,1668 1x1 | fill #ffffff@0.27
+                Ellipse [ELLIPSE] 441,1570 2x2 | fill #ffffff@0.34
+                Ellipse [ELLIPSE] 370,1697 1x1 | fill #ffffff@0.45
+                Ellipse [ELLIPSE] 329,1727 2x2 | fill #ffd98c@0.4
+                Ellipse [ELLIPSE] 408,1561 1x1 | fill #ffffff@0.4
+                Ellipse [ELLIPSE] 363,1642 1x1 | fill #ffffff@0.57
+                Ellipse [ELLIPSE] 329,1567 2x2 | fill #ffd98c@0.28
+                Ellipse [ELLIPSE] 437,1583 1x1 | fill #ffd98c@0.59
+                Ellipse [ELLIPSE] 364,1622 2x2 | fill #ffd98c@0.46
+                Ellipse [ELLIPSE] 402,1569 1x1 | fill #ffffff@0.49
+                Ellipse [ELLIPSE] 369,1651 1x1 | fill #ffffff@0.39
+                Ellipse [ELLIPSE] 390,1654 1x1 | fill #ffd98c@0.72
+                Ellipse [ELLIPSE] 387,1567 2x2 | fill #ffffff@0.53
+                Ellipse [ELLIPSE] 393,1594 1x1 | fill #ffffff@0.41
+                Ellipse [ELLIPSE] 454,1567 1x1 | fill #ffffff@0.29
+                Ellipse [ELLIPSE] 473,1574 2x2 | fill #ffd98c@0.45
+                Ellipse [ELLIPSE] 349,1615 2x2 | fill #ffd98c@0.68
+                Ellipse [ELLIPSE] 396,1562 2x2 | fill #ffffff@0.31
+                Ellipse [ELLIPSE] 327,1606 2x2 | fill #ffffff@0.29
+                Ellipse [ELLIPSE] 425,1728 1x1 | fill #ffffff@0.71
+                Ellipse [ELLIPSE] 406,1654 2x2 | fill #ffd98c@0.29
+                Ellipse [ELLIPSE] 484,1678 2x2 | fill #ffffff@0.65
+                Ellipse [ELLIPSE] 462,1578 1x1 | fill #ffffff@0.54
+                Ellipse [ELLIPSE] 324,1673 2x2 | fill #ffd98c@0.26
+                Ellipse [ELLIPSE] 439,1623 2x2 | fill #ffffff@0.47
+                Ellipse [ELLIPSE] 474,1736 1x1 | fill #ffffff@0.76
+                Ellipse [ELLIPSE] 338,1636 2x2 | fill #ffffff@0.28
+                Ellipse [ELLIPSE] 379,1639 1x1 | fill #ffd98c@0.36
+                Ellipse [ELLIPSE] 476,1662 1x1 | fill #ffffff@0.33
+                Ellipse [ELLIPSE] 462,1742 1x1 | fill #ffd98c@0.39
+                Ellipse [ELLIPSE] 318,1740 2x2 | fill #ffd98c@0.34
+                Ellipse [ELLIPSE] 482,1742 2x2 | fill #ffd98c@0.38
+                Ellipse [ELLIPSE] 364,1637 2x2 | fill #ffffff@0.64
+                Ellipse [ELLIPSE] 445,1576 2x2 | fill #ffd98c@0.48
+                Ellipse [ELLIPSE] 335,1621 2x2 | fill #ffd98c@0.42
+                Ellipse [ELLIPSE] 405,1705 2x2 | fill #ffd98c@0.52
+                Ellipse [ELLIPSE] 427,1713 2x2 | fill #ffffff@0.27
+                Ellipse [ELLIPSE] 393,1685 2x2 | fill #ffffff@0.49
+                Ellipse [ELLIPSE] 427,1595 2x2 | fill #ffffff@0.63
+                Ellipse [ELLIPSE] 452,1614 2x2 | fill #ffffff@0.3
+                Ellipse [ELLIPSE] 327,1579 2x2 | fill #ffd98c@0.63
+                Ellipse [ELLIPSE] 444,1689 2x2 | fill #ffd98c@0.46
+                Frame [FRAME] 365,1644 76x21 | HORIZONTAL gap3.2958333492279053 p5.4930548667907715/8.788887977600098/5.4930548667907715/8.788887977600098 CENTER/CENTER | fill #ffffff | r5.4930548667907715
+                  Icon/Lock [INSTANCE] 374,1650 8x8
+                  Unlock · ₹99 [TEXT] 385,1649 47x10 | "Unlock · ₹99" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #353241
+              Frame [FRAME] 492,1561 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 518,1601 11x11
+                  Image [INSTANCE] 518,1601 11x11
+                Rectangle [RECTANGLE] 492,1561 62x93 | fill #000000@0.42
+                Ellipse [ELLIPSE] 545,1564 2x2 | fill #ffffff@0.44
+                Ellipse [ELLIPSE] 520,1646 2x2 | fill #ffffff@0.57
+                Ellipse [ELLIPSE] 501,1642 1x1 | fill #ffffff@0.64
+                Ellipse [ELLIPSE] 543,1575 1x1 | fill #ffffff@0.46
+                Ellipse [ELLIPSE] 496,1577 2x2 | fill #ffffff@0.79
+                Ellipse [ELLIPSE] 516,1595 2x2 | fill #ffffff@0.65
+                Ellipse [ELLIPSE] 531,1613 1x1 | fill #ffd98c@0.5
+                Ellipse [ELLIPSE] 523,1569 2x2 | fill #ffd98c@0.31
+                Ellipse [ELLIPSE] 504,1612 2x2 | fill #ffffff@0.7
+                Ellipse [ELLIPSE] 513,1595 2x2 | fill #ffd98c@0.6
+                Ellipse [ELLIPSE] 547,1628 2x2 | fill #ffd98c@0.28
+                Ellipse [ELLIPSE] 530,1608 2x2 | fill #ffd98c@0.29
+                Ellipse [ELLIPSE] 495,1620 1x1 | fill #ffffff@0.8
+                Ellipse [ELLIPSE] 513,1582 2x2 | fill #ffffff@0.73
+              Frame [FRAME] 556,1561 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 582,1601 11x11
+                  Image [INSTANCE] 582,1601 11x11
+                Rectangle [RECTANGLE] 556,1561 62x93 | fill #000000@0.42
+                Ellipse [ELLIPSE] 562,1650 2x2 | fill #ffd98c@0.33
+                Ellipse [ELLIPSE] 572,1644 2x2 | fill #ffd98c@0.49
+                Ellipse [ELLIPSE] 572,1614 2x2 | fill #ffffff@0.41
+                Ellipse [ELLIPSE] 557,1627 2x2 | fill #ffffff@0.39
+                Ellipse [ELLIPSE] 595,1607 2x2 | fill #ffffff@0.53
+                Ellipse [ELLIPSE] 570,1614 1x1 | fill #ffffff@0.44
+                Ellipse [ELLIPSE] 571,1646 1x1 | fill #ffd98c@0.35
+                Ellipse [ELLIPSE] 598,1583 1x1 | fill #ffffff@0.49
+                Ellipse [ELLIPSE] 609,1568 2x2 | fill #ffffff@0.77
+                Ellipse [ELLIPSE] 607,1619 2x2 | fill #ffd98c@0.26
+                Ellipse [ELLIPSE] 585,1578 2x2 | fill #ffd98c@0.42
+                Ellipse [ELLIPSE] 575,1576 1x1 | fill #ffd98c@0.35
+                Ellipse [ELLIPSE] 613,1650 1x1 | fill #ffffff@0.73
+                Ellipse [ELLIPSE] 563,1601 1x1 | fill #ffffff@0.37
+              Frame [FRAME] 492,1655 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 518,1696 11x11
+                  Image [INSTANCE] 518,1696 11x11
+                Rectangle [RECTANGLE] 492,1655 62x93 | fill #000000@0.42
+                Ellipse [ELLIPSE] 511,1739 2x2 | fill #ffd98c@0.77
+                Ellipse [ELLIPSE] 496,1737 2x2 | fill #ffffff@0.41
+                Ellipse [ELLIPSE] 515,1681 1x1 | fill #ffffff@0.72
+                Ellipse [ELLIPSE] 504,1684 2x2 | fill #ffd98c@0.31
+                Ellipse [ELLIPSE] 506,1731 2x2 | fill #ffffff@0.27
+                Ellipse [ELLIPSE] 496,1727 2x2 | fill #ffffff@0.78
+                Ellipse [ELLIPSE] 544,1681 1x1 | fill #ffffff@0.75
+                Ellipse [ELLIPSE] 545,1691 1x1 | fill #ffffff@0.67
+                Ellipse [ELLIPSE] 527,1710 1x1 | fill #ffd98c@0.29
+                Ellipse [ELLIPSE] 514,1738 2x2 | fill #ffd98c@0.48
+                Ellipse [ELLIPSE] 496,1713 2x2 | fill #ffd98c@0.57
+                Ellipse [ELLIPSE] 553,1728 1x1 | fill #ffd98c@0.42
+                Ellipse [ELLIPSE] 542,1682 1x1 | fill #ffd98c@0.66
+                Ellipse [ELLIPSE] 545,1714 2x2 | fill #ffffff@0.56
+              Frame [FRAME] 556,1655 62x93 | fill #d0cecb
+                Icon/Image [INSTANCE] 582,1696 11x11
+                  Image [INSTANCE] 582,1696 11x11
+                Rectangle [RECTANGLE] 556,1655 62x93 | fill #000000@0.42
+                Ellipse [ELLIPSE] 587,1734 2x2 | fill #ffd98c@0.65
+                Ellipse [ELLIPSE] 608,1735 2x2 | fill #ffffff@0.34
+                Ellipse [ELLIPSE] 585,1744 2x2 | fill #ffffff@0.49
+                Ellipse [ELLIPSE] 578,1737 1x1 | fill #ffffff@0.78
+                Ellipse [ELLIPSE] 606,1671 2x2 | fill #ffd98c@0.56
+                Ellipse [ELLIPSE] 609,1746 2x2 | fill #ffffff@0.56
+                Ellipse [ELLIPSE] 583,1714 1x1 | fill #ffffff@0.59
+                Ellipse [ELLIPSE] 559,1704 2x2 | fill #ffd98c@0.3
+                Ellipse [ELLIPSE] 572,1666 1x1 | fill #ffd98c@0.36
+                Ellipse [ELLIPSE] 609,1672 1x1 | fill #ffd98c@0.7
+                Ellipse [ELLIPSE] 594,1662 1x1 | fill #ffd98c@0.72
+                Ellipse [ELLIPSE] 598,1694 1x1 | fill #ffd98c@0.48
+                Ellipse [ELLIPSE] 599,1711 1x1 | fill #ffd98c@0.59
+                Ellipse [ELLIPSE] 596,1733 2x2 | fill #ffffff@0.75
+            Behind the scenes prepping for next month’s workshop [TEXT] 316,1756 302x11 | "Behind the scenes prepping for next month’s workshop" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1780 302x1 | fill #f0eeeb
+          Post · Audio · Public [FRAME] 316,1788 302x73
+            Frame [FRAME] 316,1788 302x11
+              4d ago [TEXT] 316,1789 23x9 | "4d ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Frame [FRAME] 316,1803 302x33 | fill #f0eeeb | r7.690277576446533
+              Ellipse [ELLIPSE] 322,1809 21x21 | fill #353241
+              Icon/Play [INSTANCE] 328,1816 8x8
+                Play [INSTANCE] 328,1816 9x9
+                  Vector [VECTOR] 330,1817 6x7 | fill #ffffff
+              Rectangle [RECTANGLE] 351,1818 2x3 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 355,1814 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 359,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 364,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 368,1816 2x7 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 373,1816 2x8 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 377,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 381,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 386,1814 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 390,1818 2x3 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 395,1814 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 399,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 403,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 408,1816 2x7 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 412,1816 2x8 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 417,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 421,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 425,1814 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 430,1818 2x4 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 434,1814 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 439,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 443,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 447,1816 2x7 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 452,1816 2x8 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 456,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 461,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 465,1815 2x11 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 469,1818 2x4 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 474,1814 2x12 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 478,1812 2x15 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 483,1813 2x13 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 487,1816 2x7 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 491,1816 2x8 | fill #6c6c77 | r0.8239583373069763
+              Rectangle [RECTANGLE] 496,1813 2x14 | fill #6c6c77 | r0.8239583373069763
+              1:12 [TEXT] 600,1816 13x9 | "1:12" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #5f5f69
+            Voice note: staying consistent when motivation dips [TEXT] 316,1845 302x11 | "Voice note: staying consistent when motivation dips" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,1869 302x1 | fill #f0eeeb
+          Post · Photo · Public [FRAME] 316,1877 302x194
+            Frame [FRAME] 316,1877 302x11
+              6d ago [TEXT] 316,1878 23x9 | "6d ago" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+            Frame [FRAME] 316,1892 302x154 | fill IMG:ece298d0,IMG:2a9efc2e,IMG:ac99a475 | r8.788887977600098
+            Morning routine flatlay [TEXT] 316,2055 302x11 | "Morning routine flatlay" | Geist 500 8.788887977600098/11.4 ls0 LEFT | fill #353241
+          Rectangle [RECTANGLE] 316,2079 302x1 | fill #f0eeeb
+        Column 3 · Announcements Carousel + Subscriptions [FRAME] 630,240 165x464
+          Frame 27 [FRAME] 630,240 165x172 | VERTICAL gap4.394443988800049 p0/0/0/0 /CENTER
+            Frame 24 [FRAME] 630,240 165x165 | VERTICAL gap5.4930548667907715 p10.986109733581543/0/0/0 /
+              Announcement Banner · Carousel (slide 1/3) [FRAME] 630,251 165x154 | fill GRADIENT_LINEAR | r13.183333396911621
+                Ellipse [ELLIPSE] 718,207 121x121 | fill #ffffff@0.08
+                Frame [FRAME] 641,262 72x13 | HORIZONTAL gap3.2958333492279053 p2.7465274333953857/5.4930548667907715/2.7465274333953857/5.4930548667907715 CENTER/CENTER | fill #ffffff@0.16 | r4.394443988800049
+                  Ellipse [ELLIPSE] 647,267 3x3 | fill #ff6666
+                  UPCOMING EVENT [TEXT] 653,265 54x8 | "UPCOMING EVENT" | Geist 600 6.042360305786133/7.9 ls0 LEFT | fill #ffffff
+                Live Q&A: Building a Slow Morning Routine [TEXT] 641,335 143x28 | "Live Q&A: Building a\nSlow Morning Routine" | Geist 600 10.986109733581543/14.3 ls0 LEFT | fill #ffffff
+                Sun, Aug 24 · 7:00 PM [TEXT] 641,371 73x9 | "Sun, Aug 24 · 7:00 PM" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #ffffff@0.75
+                Frame [FRAME] 641,375 65x19 | HORIZONTAL gap0 p4.94374942779541/8.788887977600098/4.94374942779541/8.788887977600098 / | fill #ffffff | r5.4930548667907715
+                  Set Reminder [TEXT] 650,380 47x9 | "Set Reminder" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #353241
+            Frame [FRAME] 702,409 22x3 | HORIZONTAL gap3.2958333492279053 p0/0/0/0 / | fill #ffffff
+              Ellipse [ELLIPSE] 702,409 9x3 | fill #353241
+              Ellipse [ELLIPSE] 714,409 3x3 | fill #e2e0e6
+              Ellipse [ELLIPSE] 720,409 3x3 | fill #e2e0e6
+          Frame 29 [FRAME] 630,426 165x254 | VERTICAL gap7.140972137451172 p0/0/0/0 /
+            Frame 28 [FRAME] 630,426 165x13 | HORIZONTAL gap67.56458282470703 p0/0/0/0 SPACE_BETWEEN/CENTER
+              Subscriptions [TEXT] 630,426 66x13 | "Subscriptions" | Geist 600 9.88749885559082/12.9 ls0 LEFT | fill #353241
+              View all › [TEXT] 764,428 31x9 | "View all ›" | Geist 600 7.140972137451172/9.3 ls0 LEFT | fill #18171d
+            Plan Card · Community [FRAME] 630,446 165x99 | VERTICAL gap5.4930548667907715 p10.986109733581543/10.986109733581543/10.986109733581543/10.986109733581543 CENTER/CENTER | fill #f1f0ec | stroke #e2e0e6 0.5493054986000061I | r8.788887977600098
+              Frame 21 [FRAME] 642,458 142x76 | VERTICAL gap4.94374942779541 p0/0/0/0 /
+                Frame 19 [FRAME] 642,458 48x30 | VERTICAL gap2.7465274333953857 p0/0/0/0 /
+                  Community [TEXT] 642,458 48x11 | "Community" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #353241
+                  Frame [FRAME] 642,472 48x16 | HORIZONTAL gap1.0986109972000122 p0/0/0/0 /BASELINE
+                    ₹199 [TEXT] 642,472 30x16 | "₹199" | Geist 600 12.084720611572266/15.7 ls0 LEFT | fill #353241
+                    /mo [TEXT] 673,477 14x9 | "/mo" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+                Community posts & Lives [TEXT] 642,493 142x9 | "Community posts & Lives" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #5f5f69
+                Frame 20 [FRAME] 642,507 142x27 | VERTICAL gap2.7465274333953857 p0/0/0/0 /
+                  Button [INSTANCE] 642,507 142x27 | HORIZONTAL gap0 p4.394443988800049/13.183332443237305/4.394443988800049/13.183332443237305 CENTER/CENTER | fill #592eff | r4.394443988800049
+            Plan Card · Inner Circle [FRAME] 630,552 165x96 | VERTICAL gap3.2958333492279053 p10.986109733581543/10.986109733581543/10.986109733581543/10.986109733581543 / | fill #f1f0ec | stroke #e2e0e6 0.5493054986000061I | r8.788887977600098
+              Frame 23 [FRAME] 642,564 142x73 | VERTICAL gap3.2958333492279053 p0/0/0/0 CENTER/CENTER
+                Frame 22 [FRAME] 642,564 142x43 | VERTICAL gap3.2958333492279053 p0/0/0/0 /
+                  Inner Circle [TEXT] 642,564 142x11 | "Inner Circle" | Geist 600 8.788887977600098/11.4 ls0 LEFT | fill #353241
+                  Frame [FRAME] 642,578 48x16 | HORIZONTAL gap1.0986109972000122 p0/0/0/0 /BASELINE
+                    ₹599 [TEXT] 642,578 33x16 | "₹599" | Geist 600 12.084720611572266/15.7 ls0 LEFT | fill #353241
+                    /mo [TEXT] 676,583 14x9 | "/mo" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+                  Everything + 1:1 access [TEXT] 642,598 142x9 | "Everything + 1:1 access" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #5f5f69
+                Button [INSTANCE] 642,610 142x27 | HORIZONTAL gap0 p4.394443988800049/13.183332443237305/4.394443988800049/13.183332443237305 CENTER/CENTER | fill #592eff | r4.394443988800049
+                  Button [TEXT] 691,616 43x14 | "Subscribe" | Geist 600 8.788887977600098/13.2 ls0 LEFT | fill #ffffff
+            Frame 31 [FRAME] 630,656 165x24 | VERTICAL gap5.4930548667907715 p0/0/0/0 MAX/MAX
+              Frame 30 [FRAME] 671,656 124x24
+                Frame 26 [FRAME] 671,656 124x24 | VERTICAL gap5.4930548667907715 p0/0/0/0 /
+                  Frame 25 [FRAME] 671,656 124x24
+                    Sticky Badge · Create your own website [FRAME] 671,2550 124x24 | HORIZONTAL gap4.394443988800049 p7.140972137451172/9.88749885559082/7.140972137451172/9.88749885559082 CENTER/CENTER | fill #353241 | r548.7562255859375 | fx 0/3.2958333492279053/8.788887977600098/0 #000000/0.18
+                      Icon/Sparkle [INSTANCE] 681,2558 8x8
+                      Create your own website [TEXT] 694,2557 92x10 | "Create your own website" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #ffffff
+      Footer · Redesigned [FRAME] 48,2124 791x94 | fill #ffffff | stroke #e2e0e6 0.5493054986000061I
+        Frame [FRAME] 92,2142 703x18
+          Icon/Lightning [INSTANCE] 92,2146 9x9
+            Lightning [INSTANCE] 92,2146 9x9
+              Vector [VECTOR] 93,2146 6x8 | fill #353241
+          Powered by Creator-O [TEXT] 105,2146 82x10 | "Powered by Creator-O" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #5f5f69
+          Social Icons [INSTANCE] 675,2145 11x11
+            Vector [VECTOR] 675,2145 11x11 | fill #000100
+            Vector [VECTOR] 677,2148 6x6 | fill #000100
+            Vector [VECTOR] 683,2147 1x1 | fill #000100
+          Social Icons [INSTANCE] 692,2145 11x11
+            Vector [VECTOR] 692,2147 11x8 | fill #ff0302
+            Vector [VECTOR] 697,2149 3x3 | fill #fefefe
+          Social Icons [INSTANCE] 710,2145 11x11
+            Vector [VECTOR] 712,2145 8x11 | fill #ff004f
+            Vector [VECTOR] 711,2145 9x10 | fill #000000
+            Vector [VECTOR] 711,2145 9x10 | fill #00f2ea
+          2.4K Subscribers [TEXT] 732,2145 63x10 | "2.4K Subscribers" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #353241
+        Rectangle [RECTANGLE] 92,2172 703x1 | fill #f0eeeb
+        © 2026 Maya Chen · creators.app/mayachen [TEXT] 92,2188 147x9 | "© 2026 Maya Chen · creators.app/mayachen" | Geist 400 7.140972137451172/9.3 ls0 LEFT | fill #6c6c77
+        Frame [FRAME] 681,2182 115x23 | HORIZONTAL gap0 p6.042360305786133/10.986109733581543/6.042360305786133/10.986109733581543 / | fill #f1f0ec | stroke #e2e0e6 0.5493054986000061I | r5.4930548667907715
+          Create your own website [TEXT] 692,2189 92x10 | "Create your own website" | Geist 600 7.690277576446533/10 ls0 LEFT | fill #353241
+  Customize Panel [FRAME] 871,144 512x574 | VERTICAL gap24 p28/28/28/28 / | fill #ffffff | stroke #e2e0e6 1I | r16 | fx 0/4/16/0 #000000/0.06
+    Make it yours [TEXT] 900,173 132x24 | "Make it yours" | Inter 700 20/24.2 ls0 LEFT | fill #353241
+    Pick a look for your site. You can change this anytime. [TEXT] 900,221 456x16 | "Pick a look for your site. You can change this anytime." | Inter 400 13/15.7 ls0 LEFT | fill #5f5f69
+    Color [TEXT] 900,261 34x16 | "Color" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+    Frame [FRAME] 900,301 240x67 | HORIZONTAL gap16 p0/0/0/0 / | fill #ffffff
+      Frame [FRAME] 900,301 48x67 | VERTICAL gap6 p0/0/0/0 /CENTER | fill #ffffff
+        Frame [FRAME] 900,301 48x48 | stroke #17171c 2I | r999
+          Ellipse [ELLIPSE] 906,307 36x36 | fill #592eff
+        Purple [TEXT] 907,355 34x13 | "Purple" | Inter 400 11/13.3 ls0 LEFT | fill #6c6c77
+      Frame [FRAME] 964,301 48x67 | VERTICAL gap6 p0/0/0/0 /CENTER | fill #ffffff
+        Frame [FRAME] 964,301 48x48 | r999
+          Ellipse [ELLIPSE] 970,307 36x36 | fill #000100
+        Charcoal [TEXT] 965,355 47x13 | "Charcoal" | Inter 400 11/13.3 ls0 LEFT | fill #6c6c77
+      Frame [FRAME] 1028,301 48x67 | VERTICAL gap6 p0/0/0/0 /CENTER | fill #ffffff
+        Frame [FRAME] 1028,301 48x48 | r999
+          Ellipse [ELLIPSE] 1034,307 36x36 | fill #ff4d00
+        Orange [TEXT] 1033,355 39x13 | "Orange" | Inter 400 11/13.3 ls0 LEFT | fill #6c6c77
+      Frame [FRAME] 1092,301 48x67 | VERTICAL gap6 p0/0/0/0 /CENTER | fill #ffffff
+        Frame [FRAME] 1092,301 48x48 | r999
+          Ellipse [ELLIPSE] 1098,307 36x36 | fill #e9281f
+        Red [TEXT] 1106,355 21x13 | "Red" | Inter 400 11/13.3 ls0 LEFT | fill #6c6c77
+    Font [TEXT] 900,392 28x16 | "Font" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+    Frame [FRAME] 900,432 454x209 | VERTICAL gap10 p0/0/0/0 / | fill #ffffff
+      Frame [FRAME] 900,432 454x46 | HORIZONTAL gap12 p10/14/10/14 /CENTER | fill #f1f0ec | stroke #17171c 1.5I | r10
+        Aa [TEXT] 916,444 22x23 | "Aa" | Geist 400 18/23.4 ls0 LEFT | fill #353241
+        Geist [TEXT] 950,447 32x16 | "Geist" | Inter 400 13/15.7 ls0 LEFT | fill #353241
+      Frame [FRAME] 900,488 454x44 | HORIZONTAL gap12 p10/14/10/14 /CENTER | fill #f1f0ec | stroke #e2e0e6 1I | r10
+        Aa [TEXT] 915,499 22x22 | "Aa" | Figtree 400 18/21.6 ls0 LEFT | fill #353241
+        Figtree [TEXT] 949,502 44x16 | "Figtree" | Inter 400 13/15.7 ls0 LEFT | fill #353241
+      Frame [FRAME] 900,542 454x45 | HORIZONTAL gap12 p10/14/10/14 /CENTER | fill #f1f0ec | stroke #e2e0e6 1I | r10
+        Aa [TEXT] 915,553 22x23 | "Aa" | DM Sans 400 18/23.4 ls0 LEFT | fill #353241
+        DM Sans [TEXT] 949,557 55x16 | "DM Sans" | Inter 400 13/15.7 ls0 LEFT | fill #353241
+      Frame [FRAME] 900,597 454x44 | HORIZONTAL gap12 p10/14/10/14 /CENTER | fill #f1f0ec | stroke #e2e0e6 1I | r10
+        Aa [TEXT] 915,608 22x22 | "Aa" | Urbanist 400 18/21.6 ls0 LEFT | fill #353241
+        Urbanist [TEXT] 949,611 53x16 | "Urbanist" | Inter 400 13/15.7 ls0 LEFT | fill #353241
+  Frame 2 [FRAME] 48,945 512x64 | HORIZONTAL gap17 p0/0/0/0 /
+    Button [INSTANCE] 48,945 278x64 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #592eff | r8
+      Button [TEXT] 69,968 236x19 | "Complete Building the Website" | Inter 500 16/19.4 ls0 LEFT | fill #ffffff
+    Button [INSTANCE] 343,945 217x64 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #fafaf8 | stroke #e2e0e6 1I | r8
+      Button [TEXT] 382,968 140x19 | "Skip to Dashboard" | Inter 400 16/19.4 ls0 LEFT | fill #353241
+  Frame 4 [FRAME] 871,731 512x172 | VERTICAL gap24 p28/28/28/28 / | fill #ffffff | stroke #e2e0e6 1I | r16 | fx 0/4/16/0 #000000/0.06
+    Frame 3 [FRAME] 900,760 454x105 | VERTICAL gap24 p0/0/0/0 /
+      Frame [FRAME] 900,760 454x19 | HORIZONTAL gap12 p0/0/0/0 /CENTER | fill #ffffff
+        Icon/Image [INSTANCE] 900,760 19x19
+          Image [INSTANCE] 900,760 19x19
+            Vector [VECTOR] 902,763 15x13 | fill #353241
+        Post exclusive content for your subscribers [TEXT] 931,760 423x19 | "Post exclusive content for your subscribers" | Inter 400 16/19.4 ls0 LEFT | fill #5f5f69
+      Frame [FRAME] 900,803 454x19 | HORIZONTAL gap12 p0/0/0/0 /CENTER | fill #ffffff
+        Icon/CreditCard [INSTANCE] 900,803 19x19
+          CreditCard [INSTANCE] 900,803 19x19
+            Vector [VECTOR] 901,807 17x12 | fill #353241
+        Sell memberships & one-off unlocks [TEXT] 931,803 423x19 | "Sell memberships & one-off unlocks" | Inter 400 16/19.4 ls0 LEFT | fill #5f5f69
+      Frame [FRAME] 900,846 454x19 | HORIZONTAL gap12 p0/0/0/0 /CENTER | fill #ffffff
+        Icon/LinkSimple [INSTANCE] 900,846 19x19
+          LinkSimple [INSTANCE] 900,846 19x19
+            Vector [VECTOR] 902,848 15x15 | fill #353241
+        Replace every other bio link with this one [TEXT] 931,846 423x19 | "Replace every other bio link with this one" | Inter 400 16/19.4 ls0 LEFT | fill #5f5f69

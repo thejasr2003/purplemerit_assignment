@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-inter: var(--font-inter-face), ui-sans-serif, system-ui, sans-serif;
+  --font-figtree: var(--font-figtree-face), sans-serif;
+  --font-dmsans: var(--font-dmsans-face), sans-serif;
+  --font-urbanist: var(--font-urbanist-face), sans-serif;
+
+  --color-ink: var(--c-ink);
+  --color-ink-strong: var(--c-ink-strong);
+  --color-ink-black: var(--c-ink-black);
+  --color-muted: var(--c-muted);
+  --color-subtle: var(--c-subtle);
+  --color-disabled-text: var(--c-disabled-text);
+  --color-surface: var(--c-surface);
+  --color-surface-warm: var(--c-surface-warm);
+  --color-chip: var(--c-chip);
+  --color-disabled: var(--c-disabled);
+  --color-disabled-strong: var(--c-disabled-strong);
+  --color-line: var(--c-border);
+  --color-divider: var(--c-divider);
+  --color-line-strong: var(--c-border-strong);
+  --color-brand: var(--c-brand);
+  --color-danger: var(--c-danger);
+  --color-danger-text: var(--c-danger-text);
+
+  --radius-field: var(--r-field);
+  --radius-social: var(--r-social);
+  --radius-card-sm: var(--r-card-sm);
+  --radius-modal: var(--r-modal);
+  --radius-card: var(--r-card);
+
+  --shadow-auth: var(--sh-auth);
+  --shadow-card: var(--sh-card);
+  --shadow-modal: var(--sh-modal);
+}
+
+html, body { background: #fff; color: var(--c-ink); }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

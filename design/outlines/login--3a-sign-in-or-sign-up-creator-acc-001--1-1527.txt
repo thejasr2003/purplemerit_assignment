@@ -1,0 +1,33 @@
+3a — Sign In or Sign Up (Creator) — ACC-001 [FRAME] 0,0 1440x960 | fill IMG:ecdb63d5
+  Frame 1 [FRAME] 0,0 1440x960 | fill #ffffff@0.8 | fx BACKGROUND_BLUR4
+  Auth Card [FRAME] 440,175 560x611 | VERTICAL gap0 p0/0/0/0 / | fill #ffffff | stroke #e2e0e6 1I | r24 | fx 0/4/12/0 #000000/0.08
+    Section A [FRAME] 441,176 558x432 | VERTICAL gap24 p48/48/32/48 /CENTER
+      Brand Mark [FRAME] 684,224 72x72 | HORIZONTAL gap0 p0/0/0/0 CENTER/CENTER | fill IMG:ece298d0 | r36
+      Heading Group [FRAME] 489,320 462x56 | VERTICAL gap4 p0/0/0/0 /
+        Welcome to Creators.app [TEXT] 489,320 462x28 | "Welcome to Creators.app" | Geist 600 20/28 ls0 CENTER | fill #353241
+        Please sign in or sign up below. [TEXT] 489,352 462x24 | "Please sign in or sign up below." | Geist 400 16/24 ls0 CENTER | fill #5f5f69
+      Email Row [FRAME] 489,400 462x24 | HORIZONTAL gap0 p0/0/0/0 SPACE_BETWEEN/CENTER
+        Email [TEXT] 489,400 43x24 | "Email" | Geist 600 16/24 ls0 LEFT | fill #353241
+        Mobile Toggle [FRAME] 779,400 172x24 | HORIZONTAL gap6 p0/0/0/0 /CENTER
+          Icon/DeviceMobile [INSTANCE] 779,404 16x16
+            DeviceMobile [INSTANCE] 779,404 16x16
+              Vector [VECTOR] 783,405 9x14 | fill #353241
+          Use Mobile Number [TEXT] 801,400 150x24 | "Use Mobile Number" | Geist 600 16/24 ls0 LEFT | fill #5f5f69
+      Textfield [INSTANCE] 489,448 462x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+        Label [TEXT] 505,464 430x24 | "you@email.com" | Geist 400 16/24 ls0 LEFT | fill #6c6c77
+      Button [INSTANCE] 489,528 462x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #e5e5e8 | r8
+        Button [TEXT] 644,540 153x24 | "Continue with Email" | Geist 600 16/24 ls0 LEFT | fill #a6a6ad
+    Divider [RECTANGLE] 441,608 558x1 | fill #f0eeeb
+    Section B [FRAME] 441,609 558x176 | VERTICAL gap12 p32/48/48/48 /
+      Social Button — Google [FRAME] 489,641 462x42 | HORIZONTAL gap10 p8/24/8/24 CENTER/CENTER | fill #fafaf8 | stroke #e2e0e6 1I | r12
+        Social Icons [INSTANCE] 631,652 20x20
+          Vector [GROUP] 631,652 20x20
+            Vector [VECTOR] 641,660 10x9 | fill #4285f4
+            Vector [VECTOR] 632,663 16x8 | fill #34a853
+            Vector [VECTOR] 631,657 4x9 | fill #fbbc05
+            Vector [VECTOR] 632,652 16x8 | fill #ea4335
+        Sign in with Google [TEXT] 661,650 148x24 | "Sign in with Google" | Geist 600 16/24 ls0 LEFT | fill #353241
+      Social Button — Apple [FRAME] 489,695 462x42 | HORIZONTAL gap10 p8/24/8/24 CENTER/CENTER | fill #fafaf8 | stroke #e2e0e6 1I | r12
+        Social Icons [INSTANCE] 636,706 20x20
+          Vector [VECTOR] 638,706 17x20 | fill #000000
+        Sign in with Apple [TEXT] 666,704 138x24 | "Sign in with Apple" | Geist 600 16/24 ls0 LEFT | fill #353241

@@ -1,0 +1,23 @@
+Landing Page — Lo-Fi (Dummy) [FRAME] 0,0 1440x1396 | VERTICAL gap0 p0/0/0/0 / | fill #ffffff
+  Nav [FRAME] 0,0 1440x65 | HORIZONTAL gap0 p16/24/16/24 SPACE_BETWEEN/CENTER | fill #f5f5f5
+    Logo placeholder [RECTANGLE] 24,21 110x24 | fill #bfbfbf
+    Nav Links [FRAME] 417,24 250x17 | HORIZONTAL gap32 p0/0/0/0 /CENTER | fill #ffffff
+      Nav 1 [TEXT] 417,24 37x17 | "Nav 1" | Inter 400 14/16.9 ls0 LEFT | fill #737373
+      Nav 2 [TEXT] 486,24 39x17 | "Nav 2" | Inter 400 14/16.9 ls0 LEFT | fill #737373
+      Nav 3 [TEXT] 557,24 39x17 | "Nav 3" | Inter 400 14/16.9 ls0 LEFT | fill #737373
+      Nav 4 [TEXT] 628,24 39x17 | "Nav 4" | Inter 400 14/16.9 ls0 LEFT | fill #737373
+    Frame 35 [FRAME] 949,16 467x33 | HORIZONTAL gap283 p0/0/0/0 SPACE_BETWEEN/CENTER
+      Sign In [TEXT] 949,24 298x17 | "Sign In" | Inter 400 14/16.9 ls0 RIGHT | fill #000100
+      Sign In button placeholder [FRAME] 1271,16 145x33 | HORIZONTAL gap0 p8/16/8/16 / | fill #1e1e1e | r4
+        Join as a Creator [TEXT] 1287,24 113x17 | "Join as a Creator" | Inter 400 14/16.9 ls0 LEFT | fill #ffffff
+  Hero [FRAME] 0,65 1440x1331 | VERTICAL gap20 p96/24/96/24 /CENTER | fill #fafafa
+    PLACEHOLDER EYEBROW TEXT [TEXT] 615,161 210x15 | "PLACEHOLDER EYEBROW TEXT" | Inter 400 12/14.5 ls1.2 LEFT | fill #8c8c8c
+    Lo-Fi Dummy Headline Goes Here [TEXT] 340,196 760x116 | "Lo-Fi Dummy Headline Goes Here" | Inter 700 48/58.1 ls0 CENTER | fill #333333
+    Placeholder supporting copy for the dummy landing page. This text stands in for real messaging until content is finalized. [TEXT] 440,332 560x44 | "Placeholder supporting copy for the dummy landing page. This text stands in for real messaging until content is finalized." | Inter 400 18/21.8 ls0 CENTER | fill #737373
+    CTA Row [FRAME] 588,396 264x43 | HORIZONTAL gap12 p0/0/0/0 / | fill #ffffff
+      Primary button placeholder [FRAME] 588,396 126x41 | HORIZONTAL gap0 p12/24/12/24 / | fill #4d4d4d | r4
+        Get Started [TEXT] 612,408 78x17 | "Get Started" | Inter 400 14/16.9 ls0 LEFT | fill #ffffff
+      Secondary button placeholder [FRAME] 726,396 126x43 | HORIZONTAL gap0 p12/24/12/24 / | stroke #b3b3b3 1I | r4
+        Learn More [TEXT] 751,409 76x17 | "Learn More" | Inter 400 14/16.9 ls0 LEFT | fill #4d4d4d
+    Hero image placeholder [FRAME] 220,459 1000x460 | fill #d9d9d9
+      IMAGE PLACEHOLDER [TEXT] 645,681 150x17 | "IMAGE PLACEHOLDER" | Inter 400 14/16.9 ls0 LEFT | fill #8c8c8c

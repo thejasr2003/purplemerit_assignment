@@ -1,0 +1,32 @@
+3f — Profile Completion (Creator) — Upload Error (Invalid File) [FRAME] 0,0 1440x960 | fill #ffffff,IMG:ecdb63d5 | fx BACKGROUND_BLUR0
+  Desktop - 2 [FRAME] 0,0 1440x1024 | fill #ffffff@0.5 | fx BACKGROUND_BLUR18.600000381469727
+  Card [FRAME] 500,222 440x642 | VERTICAL gap24 p48/40/48/40 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r16 | fx 0/4/16/0 #000000/0.06
+    Complete your profile [TEXT] 572,271 297x34 | "Complete your profile" | Inter 700 28/33.9 ls0 CENTER | fill #353241
+    This is how fans will see you. [TEXT] 625,329 191x17 | "This is how fans will see you." | Inter 400 14/16.9 ls0 CENTER | fill #5f5f69
+    Avatar Upload [FRAME] 675,370 90x90
+      Avatars [INSTANCE] 675,370 90x90 | VERTICAL gap0 p0/0/0/0 CENTER/CENTER | fill #d9d9d9 | stroke #e5484d 2I | r1406.25
+        user-01 [INSTANCE] 698,393 45x45
+          Icon [VECTOR] 707,398 26x34 | stroke #808080 3.75C | r0/0/0/0
+      Frame 7 [FRAME] 743,438 22x22 | VERTICAL gap10 p0/0/0/0 CENTER/CENTER | fill #353241 | r11
+        + [TEXT] 749,445 10x9 | "+" | Inter 700 14/16.9 ls0 CENTER | fill #ffffff
+    Upload Error Message [FRAME] 544,484 353x16 | HORIZONTAL gap6 p0/0/0/0 / | fill #ffffff
+      Icon/Warning [INSTANCE] 544,484 16x16
+        Warning [INSTANCE] 544,484 16x16
+          Vector [VECTOR] 544,486 14x13 | fill #353241
+      This file is too large. Please use a PNG or JPG under 5MB. [TEXT] 566,484 331x15 | "This file is too large. Please use a PNG or JPG under 5MB." | Inter 400 12/14.5 ls0 CENTER | fill #9c2226
+    Field Row — Name [FRAME] 541,524 358x78 | HORIZONTAL gap12 p0/0/0/0 / | fill #ffffff
+      Field — First Name [FRAME] 541,524 173x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+        First Name [TEXT] 541,524 68x16 | "First Name" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+        Textfield [INSTANCE] 541,546 173x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+          Label [TEXT] 557,562 141x24 | "Aanya" | Inter 400 16/24 ls0 LEFT | fill #353241
+      Field — Last Name [FRAME] 726,524 173x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+        Last Name [TEXT] 726,524 67x16 | "Last Name" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+        Textfield [INSTANCE] 726,546 173x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+          Label [TEXT] 742,562 141x24 | "Kapoor" | Inter 400 16/24 ls0 LEFT | fill #353241
+    Field — Username [FRAME] 541,626 358x78 | VERTICAL gap6 p0/0/0/0 / | fill #ffffff
+      Username [TEXT] 541,626 64x16 | "Username" | Inter 500 13/15.7 ls0 LEFT | fill #5f5f69
+      Textfield [INSTANCE] 541,648 358x56 | HORIZONTAL gap0 p0/16/0/16 /CENTER | fill #ffffff | stroke #e2e0e6 1I | r8
+        Label [TEXT] 557,664 326x24 | "aanya" | Inter 400 16/24 ls0 LEFT | fill #353241
+    creators.app/aanya [TEXT] 665,728 110x15 | "creators.app/aanya" | Inter 400 12/14.5 ls0 LEFT | fill #6c6c77
+    Button [INSTANCE] 541,767 358x48 | HORIZONTAL gap0 p8/24/8/24 CENTER/CENTER | fill #8a8a94 | r8
+      Button [TEXT] 685,779 70x24 | "Continue" | Inter 500 16/24 ls0 LEFT | fill #ffffff
