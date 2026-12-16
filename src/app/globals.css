@@ -45,3 +45,8 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Crop zoom slider (Figma: 4px track #e5e5e8, 18px knob #d0cecb) */
+.zoom-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 9999px; background: #d0cecb; border: 2px solid #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 0.2); transition: transform .15s; }
+.zoom-slider::-webkit-slider-thumb:hover { transform: scale(1.12); }
+.zoom-slider::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #d0cecb; border: 2px solid #fff; }

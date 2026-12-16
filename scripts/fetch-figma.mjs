@@ -12,9 +12,9 @@ const H = { "X-Figma-Token": TOKEN };
 const frames = JSON.parse(fs.readFileSync("design/frames.json", "utf8"));
 
 async function get(url) {
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 12; i++) {
     const r = await fetch(url, { headers: H });
-    if (r.status === 429) { await new Promise(r => setTimeout(r, 5000 * (i + 1))); continue; }
+    if (r.status === 429) { const ra = Number(r.headers.get("retry-after") || 30); console.log("429, waiting", ra); await new Promise(res => setTimeout(res, Math.min(ra, 120) * 1000)); continue; }
     if (!r.ok) throw new Error(`${r.status} ${url} ${await r.text()}`);
     return r;
   }
