@@ -40,7 +40,11 @@
 html, body { background: #fff; color: var(--c-ink); }
 body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
-:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+@layer base {
+  /* Keyboard focus ring for buttons/links; text fields use their own border focus style. */
+  :focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+  input:focus, input:focus-visible, textarea:focus, textarea:focus-visible, select:focus, select:focus-visible { outline: none; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
