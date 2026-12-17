@@ -75,7 +75,7 @@ export function SitePreview({ color, font, firstName, lastName, username, avatar
             </div>
           </header>
 
-          <div className="mx-auto grid w-[1280px] grid-cols-[384px_550px_300px] gap-6 pt-7">
+          <div className="mx-auto grid w-[1280px] grid-cols-[384px_550px_300px] gap-6 pt-[49px]">
             {/* Column 1 · Profile */}
             <div className="flex flex-col gap-6">
               <div className="rounded-[24px] bg-[#f1f0ec] pb-5">

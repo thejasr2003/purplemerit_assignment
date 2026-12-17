@@ -44,7 +44,7 @@ export function WebsiteBuilder() {
         <p className="mt-1 text-[15px] leading-[18.2px] text-muted">Preview and customize the look — you can always change this later.</p>
       </motion.header>
 
-      <div className="mx-auto mt-[42px] grid max-w-[1335px] gap-6 lg:grid-cols-[800px_minmax(0,512px)] lg:gap-[23px]">
+      <div className="mx-auto mt-[42px] grid max-w-[1344px] gap-6 lg:grid-cols-[800px_minmax(0,512px)] lg:gap-[23px]">
         {/* Browser Chrome: 800x763, r16, shadow 0 8 24 #000/8% */}
         <motion.div {...fade(1)} className="flex h-[520px] flex-col overflow-hidden rounded-card-sm border border-line bg-white shadow-[0_8px_24px_rgb(0_0_0/0.08)] sm:h-[763px]">
           <div className="flex h-11 shrink-0 items-center gap-2 bg-chip pl-4">
@@ -127,12 +127,12 @@ export function WebsiteBuilder() {
         </div>
       </div>
 
-      <motion.div {...fade(4)} className="mx-auto mt-[42px] flex max-w-[1335px] flex-col gap-4 sm:flex-row">
+      <motion.div {...fade(4)} className="mx-auto mt-[42px] flex max-w-[1344px] flex-col gap-4 sm:flex-row">
         <motion.button
           whileTap={{ scale: 0.98 }}
           onClick={() => finish("build")}
           disabled={!!busy}
-          className="h-16 rounded-field bg-brand px-5 text-lg font-medium text-white transition-colors hover:bg-[#4a22e6] disabled:opacity-80 sm:w-[278px]"
+          className="h-16 whitespace-nowrap rounded-field bg-brand px-5 text-[17px] font-medium text-white transition-colors hover:bg-[#4a22e6] disabled:opacity-80 sm:w-[278px]"
         >
           {busy === "build" ? "Publishing…" : "Complete Building the Website"}
         </motion.button>
@@ -140,7 +140,7 @@ export function WebsiteBuilder() {
           whileTap={{ scale: 0.98 }}
           onClick={() => finish("skip")}
           disabled={!!busy}
-          className="h-16 rounded-field border border-line bg-[#fafaf8] px-5 text-lg text-ink transition-colors hover:bg-chip sm:w-[217px]"
+          className="h-16 whitespace-nowrap rounded-field border border-line bg-[#fafaf8] px-5 text-[17px] text-ink transition-colors hover:bg-chip sm:w-[217px]"
         >
           Skip to Dashboard
         </motion.button>
